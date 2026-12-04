@@ -59,3 +59,24 @@ fallback). A run that fails them is re-run once and listed.
 - R1: decided 2026-12-04: all four ages (24 runs).
 - R2: paper placement if supported: one sentence in §5.3 ("composing the rotations fails the digest in N / 24 runs
   and falls back to a full Sink, X s readiness"), no figure.
+
+## Amendment 1 (2026-12-04, approved by the user; after one run)
+
+**Seen before this amendment:** the first run only (dog, age 60, rep 1): valid, 0 / 360 blocks mismatched, no
+fallback, readiness 8.82 s.
+
+**Why:** composed and ordered re-rotation can differ only for an entry shifted two or more times. The frozen Fig. 10
+records, available before the freeze and not checked then, show (distinct shifted entries / shift events):
+dog age 10: 0 / 0, 60: 73 / 73, 150: 73 / 219, 240: 73 / 365; bfly 10: 0 / 0, 60: 65 / 65, 150: 58 / 174,
+240: 57 / 285. At ages 10 and 60 every shifted entry is shifted at most once, so the two arms are identical by
+construction, and the frozen R-H1 (>= 22 of 24) could not be met whatever the floating-point behaviour. The first run
+(age 60) is such a cell; no run of the hypothesis cells (ages 150, 240) has been seen.
+
+**Changes (runs, conditions and measures unchanged; 24 runs kept):**
+- **R-H1** (replaces the frozen one): composed re-rotation fails the digest check in >= 11 of the 12 valid runs at
+  ages 150 and 240.
+- **R-H2**: unchanged, evaluated on the failing runs at ages 150 and 240.
+- **R-C1** (structural control, new): at ages 10 and 60 composed and ordered agree (0 mismatching blocks, no fallback)
+  in all valid runs. A failure means the flag does not implement composition as specified, and the R-H1 runs are then
+  not interpreted.
+- The paper consequence in section 5 now refers to the amended R-H1.
