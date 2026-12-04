@@ -1,4 +1,4 @@
-# Ablation R: ordered vs composed RoPE re-rotation in Versioned Sink Reconstruction (DRAFT 2, 2026-12-04: user approved with all four ages; freezes after the regression in section 2; nothing run)
+# Ablation R: ordered vs composed RoPE re-rotation in Versioned Sink Reconstruction (FROZEN 2026-12-04: DRAFT 2 approved by the user with all four ages; regression on elves-01 at c8ecf54a: test_xb ALL PASS, test_m2_live ALL PASS; nothing run before the freeze)
 
 Purpose (paper, ATC 2027): §3.3 claims that the destination must re-apply the recorded positional shifts in the
 source's original order, because a single rotation by the accumulated angle does not reproduce the same
