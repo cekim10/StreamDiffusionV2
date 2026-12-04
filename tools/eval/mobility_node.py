@@ -1126,7 +1126,15 @@ class GpuRuntime:
             b.self_attn.adapt_sink_thr = -1
         freqs = self.pl.generator.model.freqs.to(self.device)
         fsl = self.fsl
-        for _, li, i, s_, d in dhdr["shifts"]:
+        shifts = dhdr["shifts"]
+        if getattr(self.args, "rope_compose", False):
+            # Ablation R (osdi/abl_rope/preregistration.md), off by default: one rotation per slot by the summed shift
+            # instead of the owner's ordered sequence; the digest check and fallback below are unchanged
+            acc = {}
+            for _, li, i, s_, d in shifts:
+                acc[(li, i, s_)] = acc.get((li, i, s_), 0) + int(d)
+            shifts = [[None, li, i, s_, d] for (li, i, s_), d in acc.items() if d]
+        for _, li, i, s_, d in shifts:
             k = self.pl.kv_cache1[li]["k"]
             k[i, s_ * fsl:(s_ + 1) * fsl] = _shift_temporal_rope(k[i, s_ * fsl:(s_ + 1) * fsl], freqs, int(d))
         view = memoryview(dpayload)
@@ -3487,6 +3495,7 @@ def parse_args(argv=None):
     p.add_argument("--dry_frag_bytes", type=int, default=4 << 20, help="dry run: fragment size the dirty set is aligned to (= the orchestrator's --frag_bytes)")
     p.add_argument("--sink_fp", action="store_true", help="W / R / N: per-call Sink value fingerprints (baseline and owned calls) and owner-side promotion events")
     p.add_argument("--recent_slots", type=int, default=0, help="(unused: Experiment A passes recent_slots per run in EXEC_HANDOFF; kept for the dry-run driver)")
+    p.add_argument("--rope_compose", action="store_true", help="Ablation R (osdi/abl_rope): compose each slot's recorded RoPE shifts into one rotation in reuse_base (default off; ablation only)")
     p.add_argument("--block_ck", action="store_true", help="Task B: per-call block checksums of every (layer, key, row, sink slot) and all slot positions in the baseline record")
     p.add_argument("--mem_log", action="store_true", help="Fig. 14 (record only): 2 Hz process RSS, GPU allocated / reserved and retained-Sink bytes -> node_<X>/memory.csv")
     p.add_argument("--fidelity_log", action="store_true", help="Fig. 13 (record only): refresh / realignment decisions per call (reference and owned calls) and per owned "
