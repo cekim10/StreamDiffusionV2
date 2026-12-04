@@ -1,4 +1,4 @@
-# Experiment L: perceptual fidelity (LPIPS) after a verified cutover (DRAFT 1, 2026-12-04, nothing run)
+# Experiment L: perceptual fidelity (LPIPS) after a verified cutover (FROZEN 2026-12-04: DRAFT 1 approved by the user with L1 = subset, L2 = 0.10; nothing run)
 
 Purpose (paper, ATC 2027): the fidelity evidence today is PSNR (Fig. 13, Table 2) and the reference-relative temporal
 PSNR (tPSNR, already measured in Fig. 13: F_T = 0.613), plus the Fig. 13d frame strips. Reviewers ask for a
@@ -45,6 +45,12 @@ Labels: [V] verified in code or records, [H] hypothesis, [R] recommendation.
 L-H2's threshold is a judgement: LPIPS 0.1 is commonly read as "minor perceptual difference"; if the user prefers a
 different threshold it must be set before any run.
 
+## 4b. Tools
+
+`tools/eval/run_lpips.sh first` (dog OTTER S 74 and dog P-sink, both dump paths checked) then `rest` (38 runs);
+`tools/eval/lpips_fl.py check` (equality with the sweep) and `compute` (LPIPS, verdicts) in `~/venv-plot` with
+`lpips` installed. Regression: no harness code changes (dumps exist since Fig. 13d).
+
 ## 5. Paper use
 
 One column in Table 2 (W3 LPIPS per input) and one sentence in §5.2 (first-call LPIPS with vs without replay). No new
@@ -52,5 +58,5 @@ figure.
 
 ## 6. Decisions for the user
 
-- L1: subset as above (40 runs, ~4 h), or the full Fig. 13 grid (190 runs, ~19 h)?
-- L2: the L-H2 threshold (0.10).
+- L1: decided 2026-12-04: the subset (40 runs).
+- L2: decided 2026-12-04: 0.10.
