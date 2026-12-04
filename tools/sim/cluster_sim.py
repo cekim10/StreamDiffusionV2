@@ -489,7 +489,23 @@ class Sim:
         nb = self.neighbors(sess.user)
         if sess.pending is not None and self.stats.t0 <= sess.pending <= self.stats.t1:
             self.stats.per_move.append((self.loop.now - sess.pending, False))
-        sess.user = self.rng.choice(nb) if nb else sess.user
+        p = self.cfg.get("persist", 0.0)
+        if p > 0 and nb:
+            # Experiment MB (osdi/fig_cluster/mobility_protocol.md): with probability p the user keeps its previous
+            # heading when that neighbour exists, else a uniform neighbour. p = 0 draws nothing extra (frozen behaviour).
+            y, x = self.xy(sess.user)
+            h = getattr(sess, "heading", None)
+            fwd = None
+            if h is not None:
+                n = (y + h[0]) * self.side + (x + h[1])
+                if 0 <= y + h[0] and 0 <= x + h[1] < self.side and n < self.cfg["E"]:
+                    fwd = n
+            nxt = fwd if (fwd is not None and self.rng.random() < p) else self.rng.choice(nb)
+            ny, nx = self.xy(nxt)
+            sess.heading = (ny - y, nx - x)
+            sess.user = nxt
+        else:
+            sess.user = self.rng.choice(nb) if nb else sess.user
         sess.move_t = self.loop.now
         sess.pending = self.loop.now if sess.owner != sess.user else None
         self.loop.at(self.loop.now + self.rng.expovariate(1 / self.cfg["dwell_s"]), self.move, sid)
@@ -890,6 +906,11 @@ GRIDS = {
     "scale_g4": {"points": [(E, 4, int(r * E * 4)) for E in (4, 8, 16, 32, 64) for r in (0.5, 0.94)],
                  "C_gbps": [10.0], "M_gb": [32.0], "dwell_s": [180.0], "seeds": [0, 1, 2, 3, 4], "T_end": 9000.0, "T_warm": 1800.0},
 }
+# Experiment MB (osdi/fig_cluster/mobility_protocol.md, DRAFT): mobility persistence x staging fan-out at the primary
+# point; persist 0 = the frozen random walk
+GRIDS["mobility"] = {"E": [16], "G": [8], "N": [64], "C_gbps": [1.0, 10.0], "M_gb": [32.0], "dwell_s": [180.0], "seeds": [0, 1, 2],
+                     "T_end": 9000.0, "T_warm": 1800.0, "methods": ["base", "otter"],
+                     "extra": {"persist": [0.0, 0.5, 0.8, 1.0], "k_stage": [1, 2, 4]}}
 BASE_CFG = {"life_s": 1200.0, "drain_per_site_h": 0.1, "drain_s": 600.0, "k_stage": 4}
 
 
@@ -899,14 +920,19 @@ def sweep(grid: str, methods=METHODS, out: Path | None = None) -> list[dict]:
     keys = ("E", "G", "N", "C_gbps", "M_gb", "dwell_s")
     res = []
     t_wall = time.time()
+    extra = g.get("extra", {})   # further cfg keys swept as a product (Experiment MB: persist, k_stage)
     if "points" in g:   # (E, G, N) triples x the product of the other dimensions
         combos = [pt + rest for pt in g["points"] for rest in itertools.product(*(g[k] for k in keys[3:]))]
     else:
         combos = list(itertools.product(*(g[k] for k in keys)))
+    xk = list(extra)
+    combos = [c + x for c in combos for x in itertools.product(*(extra[k] for k in xk))] if xk else combos
     for combo in combos:
-        cfg = dict(BASE_CFG, **dict(zip(keys, combo)), T_end=g["T_end"], T_warm=g["T_warm"])
+        cfg = dict(BASE_CFG, **dict(zip(list(keys) + xk, combo)), T_end=g["T_end"], T_warm=g["T_warm"])
         for seed in g["seeds"]:
-            for meth in methods:
+            for meth in g.get("methods", methods):
+                if meth == "base" and "k_stage" in xk and cfg["k_stage"] != extra["k_stage"][0]:
+                    continue   # Unstaged does not stage: run it once per (persist, C, seed), at the first k
                 t0 = time.time()
                 s = Sim(cfg, cal, meth, seed).run()
                 s.update({"cfg": cfg, "seed": seed, "wall_s": time.time() - t0})
