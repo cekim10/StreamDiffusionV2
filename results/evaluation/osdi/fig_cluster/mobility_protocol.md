@@ -1,4 +1,4 @@
-# Experiment MB: when does proactive staging help? Mobility persistence x staging fan-out (DRAFT 1, 2026-12-04, nothing run)
+# Experiment MB: when does proactive staging help? Mobility persistence x staging fan-out (FROZEN 2026-12-04: DRAFT 1 approved by the user with MB1 = 96 runs, MB2 = 0.10; nothing run)
 
 SIMULATED. Purpose (paper §5.6 "When does proactive staging help?"): the frozen E9 random walk found no staging gain
 (10 Gbps: readiness at the replay floor; 1 Gbps: staging traffic competes with migrations). Real users move along
@@ -46,5 +46,5 @@ simulated. Otherwise one sentence.
 
 ## 6. Decisions for the user
 
-- MB1: the grid above (96 runs, minutes on the Mac), or add dwell 60 s (fast mobility, 192 runs)?
-- MB2: the 0.10 gain threshold in MB-H1 / MB-H3.
+- MB1: decided 2026-12-04: the grid above (96 runs).
+- MB2: decided 2026-12-04: 0.10.

@@ -1,4 +1,4 @@
-# Formal concurrency experiment: design (DRAFT 3 = DRAFT 2 + user decisions D1-D4 + reprioritization P1-P5, 2026-11-04; not frozen, nothing run)
+# Formal concurrency experiment: design (DROPPED for ATC 2027 on 2026-12-04 by the user: S1 needs GPU 0 on elves-01..04 and S2 GPU 1 on elves-03 / 04, but elves-03 GPU 0 and elves-04 are in use by other users; nothing run. Previously DRAFT 3 = DRAFT 2 + user decisions D1-D4 + reprioritization P1-P5, 2026-11-04; not frozen, nothing run)
 
 Basis:
 - Pilot stages 1-2 (`pilot_protocol.md` sections 10-15).
