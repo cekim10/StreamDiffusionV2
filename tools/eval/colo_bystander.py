@@ -103,7 +103,11 @@ def ctl(a):
                 except Exception:  # noqa: BLE001
                     counts[lb] = 0
             if all(c >= a.min_calls for c in counts.values()):
-                print(f"[CO] {a.tag}: bystanders steady {counts}", flush=True)
+                for lb, ag in ags.items():   # the bystander must be on GPU a.gpu and nothing on GPU 0
+                    q = lambda g: ag.exec(["nvidia-smi", "-i", str(g), "--query-compute-apps=pid", "--format=csv,noheader"])["stdout"].strip()  # noqa: E731
+                    if q(0) or not q(a.gpu):
+                        raise SystemExit(f"[CO] {a.tag}: {lb}: GPU 0 busy ({q(0)!r}) or GPU {a.gpu} empty")
+                print(f"[CO] {a.tag}: bystanders steady {counts}; GPU 0 empty, GPU {a.gpu} in use on {','.join(ags)}", flush=True)
                 return
             time.sleep(5)
         raise SystemExit(f"[CO] {a.tag}: bystanders not steady after {a.timeout} s")
