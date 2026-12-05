@@ -16,7 +16,9 @@ DOG="--video_path examples/original.mp4 --prompt_file_path examples/prompt.txt -
 BF="--video_path data/loveu_tgve_2023/butterfly-feeding-slow-motion.mp4 --prompt_file_path data/loveu_tgve_2023/butterfly-feeding-slow-motion__background.txt --seed 0"
 BY="$PY tools/eval/colo_bystander.py ctl"
 LEAD=${LEAD:-690}
-guard() { $PY tools/eval/d0_remote.py gpu_idle --hosts A:0,A:1,B:0,B:1 || { echo "[CO] hosts not on one commit or a GPU busy on A / B"; exit 1; }; }
+guard() {   # retries for 60 s: a just-killed bystander may still hold its GPU memory for a few seconds
+  for i in 1 2 3 4 5 6 7 8 9 10 11 12; do $PY tools/eval/d0_remote.py gpu_idle --hosts A:0,A:1,B:0,B:1 && return 0; sleep 5; done
+  echo "[CO] hosts not on one commit or a GPU busy on A / B"; exit 1; }
 one() {   # workload, rep
   local X; if [ "$1" = dog ]; then X="$DOG"; else X="$BF"; fi
   local T="co_$1_rep$2"
@@ -33,6 +35,7 @@ one() {   # workload, rep
 }
 alone() {   # rep: bystanders only, 220 calls
   local T="co_alone_rep$1"
+  [ -f "results/evaluation/osdi/colo/bystander/${T}_B.jsonl" ] && { echo "[CO] $T exists, skipped"; return; }
   guard
   $BY start --tag "$T" && $BY wait --tag "$T" --min_calls 220 --timeout 1200
   $BY stop --tag "$T"; $BY fetch --tag "$T"
