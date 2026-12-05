@@ -49,6 +49,15 @@ Fig. 7 validity for S1 (`fig7_report.run_record`). Bystander: process alive unti
 >= 10 intervals in W0 and >= 5 in Wm. GPU 0 and GPU 1 idle on A and B before each run, one commit on all hosts. An
 invalid run is re-run once and listed.
 
+## Note 1 (2026-12-05, after the first run; hypotheses, measures and rules unchanged)
+
+The first run (dog rep 1) is invalid by section 5: both bystanders finished their looped input (1,022 calls, ~9 min)
+458 s before S1's trigger, because the orchestrator needs ~970 s from its start to the trigger (node launch and
+reference generation). No bystander interval overlaps any window, so nothing about CO-H1/H2 was seen. Procedure change:
+the orchestrator starts first and the bystanders start 690 s later (trigger ~280 s into their ~600 s run); the GPU
+check now asserts that each bystander's own pid is on GPU 1 and not on GPU 0 (S1 is on GPU 0 by then). The invalid run
+is moved to `expCO_dog_invalid_note1` and dog rep 1 is re-run.
+
 ## 6. Paper use
 
 If supported: one or two sentences in §5.7 ("a migration slows a co-located session on the source / destination host by

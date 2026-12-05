@@ -103,11 +103,11 @@ def ctl(a):
                 except Exception:  # noqa: BLE001
                     counts[lb] = 0
             if all(c >= a.min_calls for c in counts.values()):
-                for lb, ag in ags.items():   # the bystander must be on GPU a.gpu and nothing on GPU 0
-                    q = lambda g: ag.exec(["nvidia-smi", "-i", str(g), "--query-compute-apps=pid", "--format=csv,noheader"])["stdout"].strip()  # noqa: E731
-                    if q(0) or not q(a.gpu):
-                        raise SystemExit(f"[CO] {a.tag}: {lb}: GPU 0 busy ({q(0)!r}) or GPU {a.gpu} empty")
-                print(f"[CO] {a.tag}: bystanders steady {counts}; GPU 0 empty, GPU {a.gpu} in use on {','.join(ags)}", flush=True)
+                for lb, ag in ags.items():   # the bystander process must be on GPU a.gpu and not on GPU 0
+                    q = lambda g: ag.exec(["nvidia-smi", "-i", str(g), "--query-compute-apps=pid", "--format=csv,noheader"])["stdout"].split()  # noqa: E731
+                    if str(pids[lb]) in q(0) or str(pids[lb]) not in q(a.gpu):
+                        raise SystemExit(f"[CO] {a.tag}: {lb}: bystander pid {pids[lb]} not on GPU {a.gpu} only (GPU 0 {q(0)}, GPU {a.gpu} {q(a.gpu)})")
+                print(f"[CO] {a.tag}: bystanders steady {counts}; bystander pids on GPU {a.gpu} only, on {','.join(ags)}", flush=True)
                 return
             time.sleep(5)
         raise SystemExit(f"[CO] {a.tag}: bystanders not steady after {a.timeout} s")

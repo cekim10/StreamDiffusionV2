@@ -15,15 +15,20 @@ OTTER="--replay_window 12 --replay_lag 1 --replay_sink_sync --replay_retain --re
 DOG="--video_path examples/original.mp4 --prompt_file_path examples/prompt.txt --seed 0"
 BF="--video_path data/loveu_tgve_2023/butterfly-feeding-slow-motion.mp4 --prompt_file_path data/loveu_tgve_2023/butterfly-feeding-slow-motion__background.txt --seed 0"
 BY="$PY tools/eval/colo_bystander.py ctl"
+LEAD=${LEAD:-690}
 guard() { $PY tools/eval/d0_remote.py gpu_idle --hosts A:0,A:1,B:0,B:1 || { echo "[CO] hosts not on one commit or a GPU busy on A / B"; exit 1; }; }
 one() {   # workload, rep
   local X; if [ "$1" = dog ]; then X="$DOG"; else X="$BF"; fi
   local T="co_$1_rep$2"
   guard
-  $BY start --tag "$T" && $BY wait --tag "$T" || { $BY stop --tag "$T"; echo "[CO] $T: bystanders failed to start"; return; }
-  echo "[CO] === expCO_$1 Drift rep $2 (bystanders on A:1, B:1)"
+  # Note 1: the orchestrator reaches the trigger ~970 s after it starts (node launch + reference) and a bystander lives
+  # ~600 s, so the bystanders start LEAD s after the orchestrator (trigger ~280 s into their run).
+  echo "[CO] === expCO_$1 Drift rep $2 (bystanders on A:1, B:1 from +${LEAD}s)"
   $PY tools/eval/mobility_orchestrate.py --experiment "expCO_$1" --launch $COMMON --xb_policy_settings "$SETV" $OTTER --policies precopy_replay \
-    --rep_start "$2" --reps 1 --node_extra="$X" || echo "[CO] expCO_$1 rep $2: exit $?"
+    --rep_start "$2" --reps 1 --node_extra="$X" & local po=$!
+  sleep "$LEAD"
+  $BY start --tag "$T" && $BY wait --tag "$T" || echo "[CO] $T: bystanders failed to start (run invalid)"
+  wait $po || echo "[CO] expCO_$1 rep $2: exit $?"
   $BY stop --tag "$T"; $BY fetch --tag "$T"
 }
 alone() {   # rep: bystanders only, 220 calls
