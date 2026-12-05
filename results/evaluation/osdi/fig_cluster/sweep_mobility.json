@@ -1,0 +1,6656 @@
+{
+ "grid": "mobility",
+ "grid_def": {
+  "E": [
+   16
+  ],
+  "G": [
+   8
+  ],
+  "N": [
+   64
+  ],
+  "C_gbps": [
+   1.0,
+   10.0
+  ],
+  "M_gb": [
+   32.0
+  ],
+  "dwell_s": [
+   180.0
+  ],
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "T_end": 9000.0,
+  "T_warm": 1800.0,
+  "methods": [
+   "base",
+   "otter"
+  ],
+  "extra": {
+   "persist": [
+    0.0,
+    0.5,
+    0.8,
+    1.0
+   ],
+   "k_stage": [
+    1,
+    2,
+    4
+   ]
+  }
+ },
+ "base_cfg": {
+  "life_s": 1200.0,
+  "drain_per_site_h": 0.1,
+  "drain_s": 600.0,
+  "k_stage": 4
+ },
+ "runs": [
+  {
+   "method": "base",
+   "local_frac": 0.8160649078200075,
+   "remote_frac": 0.17741923086942257,
+   "stall_frac": 0.006515861310569955,
+   "stalls_per_session_h": {
+    "1.0": 15.617187499999996,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 23.457100718051805,
+   "migrations": {
+    "started": 2397,
+    "completed": 2005,
+    "cancelled": 340,
+    "base_delta": 841,
+    "base_full": 1556,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 1970,
+    "p50": 24.453699173422137,
+    "p90": 59.02313800252159,
+    "p99": 170.06972265531795,
+    "mean": 31.855324866729955
+   },
+   "no_local_after_move_s": {
+    "n": 2373,
+    "p50": 23.897904059329903,
+    "p90": 59.21021003206397,
+    "p99": 177.3868060664654,
+    "mean": 30.91725256343542
+   },
+   "moves_reaching_local": 0.8162663295406658,
+   "moves": 2373,
+   "bytes_per_session_h_gb": {
+    "patch": 4.417030261895292,
+    "migration": 23.42877871039972
+   },
+   "peak_gbps": 9.000000000000002,
+   "mean_gbps": 3.960292831615282,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 19.73599416535012,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 479.57147444515704,
+   "blocked_starts": 0,
+   "session_h": 128.00000000000003,
+   "reuse_ratio": 0.3508552357113058,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 1,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 1.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.0,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 0,
+   "wall_s": 0.8839578628540039
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.81026820594151,
+   "remote_frac": 0.18335574521537631,
+   "stall_frac": 0.0063760488431137095,
+   "stalls_per_session_h": {
+    "1.0": 15.265624999999996,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 22.95377583520934,
+   "migrations": {
+    "started": 2379,
+    "completed": 1960,
+    "cancelled": 367,
+    "base_delta": 1248,
+    "base_full": 1131,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 1930,
+    "p50": 22.670837214332096,
+    "p90": 68.12276441338963,
+    "p99": 168.56314813059316,
+    "mean": 32.78713105095859
+   },
+   "no_local_after_move_s": {
+    "n": 2376,
+    "p50": 21.34695031222236,
+    "p90": 68.50124603821587,
+    "p99": 169.22311849062953,
+    "mean": 32.20907813527671
+   },
+   "moves_reaching_local": 0.8021885521885522,
+   "moves": 2376,
+   "bytes_per_session_h_gb": {
+    "staging": 19.680529529796516,
+    "patch": 4.6700634490901445,
+    "migration": 17.631057577027505
+   },
+   "peak_gbps": 11.62496768582456,
+   "mean_gbps": 5.970723634619017,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.1,
+   "mem_site_mean_gb": 25.006773930866565,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 502.19622265324927,
+   "blocked_starts": 0,
+   "session_h": 128.00000000000003,
+   "reuse_ratio": 0.5245901639344263,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 1,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 1.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.0,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 0,
+   "wall_s": 1.736685037612915
+  },
+  {
+   "method": "base",
+   "local_frac": 0.816465079121792,
+   "remote_frac": 0.1770144794850996,
+   "stall_frac": 0.006520441393108404,
+   "stalls_per_session_h": {
+    "1.0": 15.6015625,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 23.47358901519034,
+   "migrations": {
+    "started": 2379,
+    "completed": 1998,
+    "cancelled": 318,
+    "base_delta": 883,
+    "base_full": 1496,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 1971,
+    "p50": 24.453699173422592,
+    "p90": 57.50118033495528,
+    "p99": 127.72702810149622,
+    "mean": 30.067754078560803
+   },
+   "no_local_after_move_s": {
+    "n": 2368,
+    "p50": 23.897904059329903,
+    "p90": 59.32192378338732,
+    "p99": 149.80579555281474,
+    "mean": 30.540266183211667
+   },
+   "moves_reaching_local": 0.8234797297297297,
+   "moves": 2368,
+   "bytes_per_session_h_gb": {
+    "patch": 4.641233452020729,
+    "migration": 22.80787620904093
+   },
+   "peak_gbps": 9.470224885566735,
+   "mean_gbps": 3.903873374017602,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 20.127538423624177,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 471.8973557478778,
+   "blocked_starts": 0,
+   "session_h": 128.0,
+   "reuse_ratio": 0.37116435477091214,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 1,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 1.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.0,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 1,
+   "wall_s": 0.8929169178009033
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.8001905149046508,
+   "remote_frac": 0.19349472390019626,
+   "stall_frac": 0.006314761195152966,
+   "stalls_per_session_h": {
+    "1.0": 15.1171875,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 22.7331403025507,
+   "migrations": {
+    "started": 2366,
+    "completed": 1943,
+    "cancelled": 366,
+    "base_delta": 1269,
+    "base_full": 1097,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 1905,
+    "p50": 22.670837214332096,
+    "p90": 68.42664750504173,
+    "p99": 146.31926398377982,
+    "mean": 31.873165422085165
+   },
+   "no_local_after_move_s": {
+    "n": 2357,
+    "p50": 22.670837214332096,
+    "p90": 73.82328796212732,
+    "p99": 172.41631894076272,
+    "mean": 33.335583442239546
+   },
+   "moves_reaching_local": 0.7950784896054306,
+   "moves": 2357,
+   "bytes_per_session_h_gb": {
+    "staging": 19.83246747995797,
+    "patch": 5.124616522738385,
+    "migration": 17.27091312777303
+   },
+   "peak_gbps": 11.683258986659562,
+   "mean_gbps": 6.0057595918890785,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.1,
+   "mem_site_mean_gb": 24.959848058416465,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 526.5285695729601,
+   "blocked_starts": 0,
+   "session_h": 128.0,
+   "reuse_ratio": 0.5363482671174978,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 1,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 1.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.0,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 1,
+   "wall_s": 1.7988216876983643
+  },
+  {
+   "method": "base",
+   "local_frac": 0.841439775619663,
+   "remote_frac": 0.15183236857158308,
+   "stall_frac": 0.0067278558087539835,
+   "stalls_per_session_h": {
+    "1.0": 16.13281250000001,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 24.220360624241067,
+   "migrations": {
+    "started": 2408,
+    "completed": 2066,
+    "cancelled": 295,
+    "base_delta": 934,
+    "base_full": 1474,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2046,
+    "p50": 23.89790405932945,
+    "p90": 53.73205202450663,
+    "p99": 107.47798631220257,
+    "mean": 28.028268186095737
+   },
+   "no_local_after_move_s": {
+    "n": 2398,
+    "p50": 23.430552905667355,
+    "p90": 54.24742128786602,
+    "p99": 110.81816371095738,
+    "mean": 27.206336428915268
+   },
+   "moves_reaching_local": 0.8469557964970809,
+   "moves": 2398,
+   "bytes_per_session_h_gb": {
+    "patch": 3.9399470634450666,
+    "migration": 22.663905502612288
+   },
+   "peak_gbps": 9.087247873707849,
+   "mean_gbps": 3.7836590316170158,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 21.360015543523623,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 446.1467564361353,
+   "blocked_starts": 0,
+   "session_h": 127.99999999999993,
+   "reuse_ratio": 0.38787375415282394,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 1,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 1.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.0,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 2,
+   "wall_s": 0.8464388847351074
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.8317455745845134,
+   "remote_frac": 0.16170723647822455,
+   "stall_frac": 0.006547188937262108,
+   "stalls_per_session_h": {
+    "1.0": 15.703125000000009,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 23.569880174143616,
+   "migrations": {
+    "started": 2389,
+    "completed": 2014,
+    "cancelled": 321,
+    "base_delta": 1355,
+    "base_full": 1034,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 1999,
+    "p50": 15.998203451635163,
+    "p90": 65.29449892100274,
+    "p99": 143.75545763191622,
+    "mean": 29.00139601766695
+   },
+   "no_local_after_move_s": {
+    "n": 2375,
+    "p50": 16.766963091490652,
+    "p90": 65.83558806733345,
+    "p99": 144.61979375554438,
+    "mean": 28.731233590021063
+   },
+   "moves_reaching_local": 0.8332631578947368,
+   "moves": 2375,
+   "bytes_per_session_h_gb": {
+    "patch": 4.275683818290795,
+    "migration": 16.486565151602544,
+    "staging": 19.548917755835056
+   },
+   "peak_gbps": 10.365515910098795,
+   "mean_gbps": 5.733143712103545,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.05,
+   "mem_site_mean_gb": 26.008770422685107,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 472.86985024643246,
+   "blocked_starts": 0,
+   "session_h": 127.99999999999993,
+   "reuse_ratio": 0.567182921724571,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 1,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 1.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.0,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 2,
+   "wall_s": 1.691431999206543
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.7945625547615399,
+   "remote_frac": 0.19918493482764618,
+   "stall_frac": 0.006252510410813945,
+   "stalls_per_session_h": {
+    "1.0": 14.976562499999996,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 22.50911004963065,
+   "migrations": {
+    "started": 2381,
+    "completed": 1926,
+    "cancelled": 394,
+    "base_delta": 1446,
+    "base_full": 935,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 1899,
+    "p50": 19.464410313043118,
+    "p90": 82.38473464149683,
+    "p99": 161.17829664821875,
+    "mean": 34.91621941413642
+   },
+   "no_local_after_move_s": {
+    "n": 2358,
+    "p50": 19.573504602896264,
+    "p90": 81.30251824565494,
+    "p99": 163.99245514400263,
+    "mean": 34.43946848136706
+   },
+   "moves_reaching_local": 0.7943172179813401,
+   "moves": 2358,
+   "bytes_per_session_h_gb": {
+    "staging": 34.41476765397867,
+    "patch": 5.058383705034139,
+    "migration": 14.789635452621422
+   },
+   "peak_gbps": 13.01825632744378,
+   "mean_gbps": 7.717374124321362,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.4,
+   "mem_site_mean_gb": 27.26562831999449,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 549.6401957706341,
+   "blocked_starts": 0,
+   "session_h": 128.00000000000003,
+   "reuse_ratio": 0.6073078538429232,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 2,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 1.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.0,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 0,
+   "wall_s": 3.059390068054199
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.7801845249783803,
+   "remote_frac": 0.21370724333512606,
+   "stall_frac": 0.006108231686493599,
+   "stalls_per_session_h": {
+    "1.0": 14.6328125,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 21.989634071376955,
+   "migrations": {
+    "started": 2341,
+    "completed": 1877,
+    "cancelled": 410,
+    "base_delta": 1404,
+    "base_full": 937,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 1851,
+    "p50": 21.225095520079776,
+    "p90": 79.64749297143135,
+    "p99": 178.6564147989411,
+    "mean": 35.36520842350364
+   },
+   "no_local_after_move_s": {
+    "n": 2347,
+    "p50": 22.16943363647215,
+    "p90": 83.67924440262414,
+    "p99": 200.02541481261142,
+    "mean": 37.16845476655015
+   },
+   "moves_reaching_local": 0.7771623348956114,
+   "moves": 2347,
+   "bytes_per_session_h_gb": {
+    "patch": 5.587952821508057,
+    "migration": 14.721732271524095,
+    "staging": 34.07362132392426
+   },
+   "peak_gbps": 13.056582642910394,
+   "mean_gbps": 7.734514690411582,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.4,
+   "mem_site_mean_gb": 27.20198592474977,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 591.2110762890735,
+   "blocked_starts": 0,
+   "session_h": 128.0,
+   "reuse_ratio": 0.5997436992738147,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 2,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 1.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.0,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 1,
+   "wall_s": 2.985520124435425
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.8172428768681785,
+   "remote_frac": 0.1763110111651793,
+   "stall_frac": 0.006446111966642131,
+   "stalls_per_session_h": {
+    "1.0": 15.453125000000009,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 23.20607945449168,
+   "migrations": {
+    "started": 2384,
+    "completed": 1981,
+    "cancelled": 343,
+    "base_delta": 1535,
+    "base_full": 849,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 1962,
+    "p50": 16.238676492846025,
+    "p90": 71.03917339968939,
+    "p99": 157.94977632613518,
+    "mean": 30.622049494983283
+   },
+   "no_local_after_move_s": {
+    "n": 2372,
+    "p50": 17.032276900154102,
+    "p90": 72.7266125267447,
+    "p99": 164.41533430065192,
+    "mean": 31.123521261090104
+   },
+   "moves_reaching_local": 0.8199831365935919,
+   "moves": 2372,
+   "bytes_per_session_h_gb": {
+    "staging": 34.20922093037654,
+    "patch": 4.588037172418435,
+    "migration": 13.727156931903734
+   },
+   "peak_gbps": 11.867013400762454,
+   "mean_gbps": 7.470139027157082,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.35,
+   "mem_site_mean_gb": 27.987485072777268,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 518.6275900722627,
+   "blocked_starts": 0,
+   "session_h": 127.99999999999993,
+   "reuse_ratio": 0.6438758389261745,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 2,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 1.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.0,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 2,
+   "wall_s": 2.844735860824585
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.7335081287565501,
+   "remote_frac": 0.26094519246701253,
+   "stall_frac": 0.0055466787764372515,
+   "stalls_per_session_h": {
+    "1.0": 13.289062499999996,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 19.968108819589403,
+   "migrations": {
+    "started": 2333,
+    "completed": 1710,
+    "cancelled": 541,
+    "base_delta": 1305,
+    "base_full": 1028,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 1681,
+    "p50": 25.33592186929127,
+    "p90": 112.41695612476542,
+    "p99": 222.7574285522851,
+    "mean": 45.840811128076815
+   },
+   "no_local_after_move_s": {
+    "n": 2303,
+    "p50": 26.860410015355228,
+    "p90": 111.67437720444195,
+    "p99": 226.31487884243688,
+    "mean": 45.89345772652896
+   },
+   "moves_reaching_local": 0.7186278766825879,
+   "moves": 2303,
+   "bytes_per_session_h_gb": {
+    "staging": 44.95932226190594,
+    "patch": 6.491350979988537,
+    "migration": 14.682157652786776
+   },
+   "peak_gbps": 13.065501570327516,
+   "mean_gbps": 9.405558171688469,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.6,
+   "mem_site_mean_gb": 28.172860321561526,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 734.8097608632307,
+   "blocked_starts": 0,
+   "session_h": 128.00000000000003,
+   "reuse_ratio": 0.5593656236605229,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 4,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 1.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.0,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 0,
+   "wall_s": 5.232554197311401
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.7119479756106384,
+   "remote_frac": 0.28257290476023655,
+   "stall_frac": 0.005479119629125169,
+   "stalls_per_session_h": {
+    "1.0": 13.125,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 19.72483066485058,
+   "migrations": {
+    "started": 2301,
+    "completed": 1685,
+    "cancelled": 538,
+    "base_delta": 1275,
+    "base_full": 1026,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 1659,
+    "p50": 28.779941029530164,
+    "p90": 112.10025163960563,
+    "p99": 250.78687983467353,
+    "mean": 47.489196433473516
+   },
+   "no_local_after_move_s": {
+    "n": 2288,
+    "p50": 30.89730358925226,
+    "p90": 115.4293228692959,
+    "p99": 250.78687983467353,
+    "mean": 49.300214575108086
+   },
+   "moves_reaching_local": 0.7115384615384616,
+   "moves": 2288,
+   "bytes_per_session_h_gb": {
+    "patch": 6.892553163831846,
+    "migration": 14.569989944663655,
+    "staging": 44.32293901961551
+   },
+   "peak_gbps": 13.218516998389056,
+   "mean_gbps": 9.356157458220839,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.6,
+   "mem_site_mean_gb": 27.920740556030054,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 792.1477886561214,
+   "blocked_starts": 0,
+   "session_h": 128.0,
+   "reuse_ratio": 0.5541069100391134,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 4,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 1.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.0,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 1,
+   "wall_s": 5.232462167739868
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.7638837554564281,
+   "remote_frac": 0.23032072199040138,
+   "stall_frac": 0.005795522553170505,
+   "stalls_per_session_h": {
+    "1.0": 13.898437500000007,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 20.863881191413814,
+   "migrations": {
+    "started": 2353,
+    "completed": 1784,
+    "cancelled": 498,
+    "base_delta": 1421,
+    "base_full": 932,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 1770,
+    "p50": 21.275622257619034,
+    "p90": 93.23892377455286,
+    "p99": 197.07432465951752,
+    "mean": 39.49116688387015
+   },
+   "no_local_after_move_s": {
+    "n": 2318,
+    "p50": 23.24794407682839,
+    "p90": 97.57607351658044,
+    "p99": 197.23376516293501,
+    "mean": 41.24242243228397
+   },
+   "moves_reaching_local": 0.7532355478861087,
+   "moves": 2318,
+   "bytes_per_session_h_gb": {
+    "staging": 46.345772654096784,
+    "patch": 5.742485433065661,
+    "migration": 13.59184835909197
+   },
+   "peak_gbps": 13.085690168422452,
+   "mean_gbps": 9.341170694578551,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.6,
+   "mem_site_mean_gb": 28.58467146198157,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 693.6931068976061,
+   "blocked_starts": 0,
+   "session_h": 127.99999999999993,
+   "reuse_ratio": 0.6039099022524437,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 4,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 1.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.0,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 2,
+   "wall_s": 5.203105688095093
+  },
+  {
+   "method": "base",
+   "local_frac": 0.8045410817467225,
+   "remote_frac": 0.1891194019107569,
+   "stall_frac": 0.006339516342520712,
+   "stalls_per_session_h": {
+    "1.0": 15.20312500000001,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 22.82225883307452,
+   "migrations": {
+    "started": 2281,
+    "completed": 1951,
+    "cancelled": 285,
+    "base_delta": 743,
+    "base_full": 1538,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 1913,
+    "p50": 24.453699173423047,
+    "p90": 56.299593551586895,
+    "p99": 146.6864488685169,
+    "mean": 31.318139569032102
+   },
+   "no_local_after_move_s": {
+    "n": 2294,
+    "p50": 24.251295329407185,
+    "p90": 60.43441536223963,
+    "p99": 212.94817180581413,
+    "mean": 32.54394125080479
+   },
+   "moves_reaching_local": 0.8247602441150829,
+   "moves": 2294,
+   "bytes_per_session_h_gb": {
+    "patch": 4.20498464819135,
+    "migration": 23.467953122962914
+   },
+   "peak_gbps": 9.000000000000002,
+   "mean_gbps": 3.935706705230832,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 22.33155391070172,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 470.8735453225053,
+   "blocked_starts": 0,
+   "session_h": 127.99999999999991,
+   "reuse_ratio": 0.3257343270495397,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 1,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 1.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.5,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 0,
+   "wall_s": 0.8844258785247803
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.792288543865751,
+   "remote_frac": 0.20148706423800283,
+   "stall_frac": 0.00622439189624615,
+   "stalls_per_session_h": {
+    "1.0": 14.92968750000001,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 22.40781082648612,
+   "migrations": {
+    "started": 2289,
+    "completed": 1916,
+    "cancelled": 322,
+    "base_delta": 1171,
+    "base_full": 1118,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 1875,
+    "p50": 23.430552905667355,
+    "p90": 66.76096161770738,
+    "p99": 161.15671001967848,
+    "mean": 33.04343506068677
+   },
+   "no_local_after_move_s": {
+    "n": 2289,
+    "p50": 23.430552905667355,
+    "p90": 72.00560933389897,
+    "p99": 226.80192943905558,
+    "mean": 34.79167601285829
+   },
+   "moves_reaching_local": 0.8108344255133246,
+   "moves": 2289,
+   "bytes_per_session_h_gb": {
+    "patch": 4.522724350867223,
+    "staging": 21.391196233532398,
+    "migration": 17.64902462936377
+   },
+   "peak_gbps": 12.020033043784204,
+   "mean_gbps": 6.195618874846388,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.15,
+   "mem_site_mean_gb": 26.230993571942946,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 502.91141257185143,
+   "blocked_starts": 0,
+   "session_h": 127.99999999999991,
+   "reuse_ratio": 0.5115771079073831,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 1,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 1.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.5,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 0,
+   "wall_s": 1.8000750541687012
+  },
+  {
+   "method": "base",
+   "local_frac": 0.8155197250490546,
+   "remote_frac": 0.17794712748660546,
+   "stall_frac": 0.006533147464339953,
+   "stalls_per_session_h": {
+    "1.0": 15.640624999999996,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 23.519407651638346,
+   "migrations": {
+    "started": 2417,
+    "completed": 2008,
+    "cancelled": 360,
+    "base_delta": 752,
+    "base_full": 1665,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 1975,
+    "p50": 25.08327208299852,
+    "p90": 57.846671889892605,
+    "p99": 124.92255654068049,
+    "mean": 31.15545250738817
+   },
+   "no_local_after_move_s": {
+    "n": 2418,
+    "p50": 24.62312656148879,
+    "p90": 58.40714492453117,
+    "p99": 155.05615122466043,
+    "mean": 30.94579105328127
+   },
+   "moves_reaching_local": 0.8052109181141439,
+   "moves": 2418,
+   "bytes_per_session_h_gb": {
+    "patch": 4.824524847461352,
+    "migration": 25.00013821353046
+   },
+   "peak_gbps": 10.000000000000002,
+   "mean_gbps": 4.2417298575632625,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 21.098731073913683,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 499.182598871103,
+   "blocked_starts": 0,
+   "session_h": 128.00000000000003,
+   "reuse_ratio": 0.31112949937939594,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 1,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 1.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.5,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 1,
+   "wall_s": 0.9842450618743896
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.8039287034774297,
+   "remote_frac": 0.18954881601291199,
+   "stall_frac": 0.006522480509658252,
+   "stalls_per_session_h": {
+    "1.0": 15.617187499999996,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 23.4810064894221,
+   "migrations": {
+    "started": 2422,
+    "completed": 2002,
+    "cancelled": 362,
+    "base_delta": 1244,
+    "base_full": 1178,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 1963,
+    "p50": 23.89790405932945,
+    "p90": 67.00248691379784,
+    "p99": 166.2430301967861,
+    "mean": 33.13777256331455
+   },
+   "no_local_after_move_s": {
+    "n": 2416,
+    "p50": 23.240210230444063,
+    "p90": 67.36980943068284,
+    "p99": 174.27358539022134,
+    "mean": 32.68024655767763
+   },
+   "moves_reaching_local": 0.8021523178807947,
+   "moves": 2416,
+   "bytes_per_session_h_gb": {
+    "staging": 22.05731492668227,
+    "patch": 5.200519952746707,
+    "migration": 18.540499077442202
+   },
+   "peak_gbps": 11.519786123357267,
+   "mean_gbps": 6.513540829421786,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.25,
+   "mem_site_mean_gb": 26.76896558607148,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 532.2240548359216,
+   "blocked_starts": 0,
+   "session_h": 128.00000000000003,
+   "reuse_ratio": 0.5136251032204789,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 1,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 1.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.5,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 1,
+   "wall_s": 1.96185302734375
+  },
+  {
+   "method": "base",
+   "local_frac": 0.8353227040800734,
+   "remote_frac": 0.15799237841930913,
+   "stall_frac": 0.006684917500617552,
+   "stalls_per_session_h": {
+    "1.0": 16.039062499999993,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 24.06570300222314,
+   "migrations": {
+    "started": 2412,
+    "completed": 2053,
+    "cancelled": 313,
+    "base_delta": 735,
+    "base_full": 1677,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2025,
+    "p50": 24.648899407016415,
+    "p90": 52.43816946112747,
+    "p99": 103.01642722395263,
+    "mean": 29.2439300869642
+   },
+   "no_local_after_move_s": {
+    "n": 2390,
+    "p50": 24.29183913691577,
+    "p90": 53.22684969603097,
+    "p99": 120.05595953384363,
+    "mean": 29.076435666772472
+   },
+   "moves_reaching_local": 0.8414225941422594,
+   "moves": 2390,
+   "bytes_per_session_h_gb": {
+    "patch": 4.133238522007392,
+    "migration": 25.225522331764232
+   },
+   "peak_gbps": 9.155293853824505,
+   "mean_gbps": 4.175468210314233,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 22.946952352811486,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 485.20438251893916,
+   "blocked_starts": 0,
+   "session_h": 128.00000000000006,
+   "reuse_ratio": 0.30472636815920395,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 1,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 1.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.5,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 2,
+   "wall_s": 0.8665447235107422
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.8234214823520463,
+   "remote_frac": 0.1700884190397199,
+   "stall_frac": 0.006490098608233801,
+   "stalls_per_session_h": {
+    "1.0": 15.570312499999993,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 23.364354989641672,
+   "migrations": {
+    "started": 2417,
+    "completed": 1995,
+    "cancelled": 358,
+    "base_delta": 1192,
+    "base_full": 1225,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 1968,
+    "p50": 23.240210230444063,
+    "p90": 65.39573208466209,
+    "p99": 117.25676454173936,
+    "mean": 30.623012341772064
+   },
+   "no_local_after_move_s": {
+    "n": 2376,
+    "p50": 22.97026282787101,
+    "p90": 64.49579135657405,
+    "p99": 128.14738629001295,
+    "mean": 30.62218363273171
+   },
+   "moves_reaching_local": 0.8215488215488216,
+   "moves": 2376,
+   "bytes_per_session_h_gb": {
+    "staging": 22.080988937215363,
+    "patch": 4.5039483072944755,
+    "migration": 18.88155722172147
+   },
+   "peak_gbps": 11.609984679581117,
+   "mean_gbps": 6.46634587964182,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.2,
+   "mem_site_mean_gb": 26.805120464707546,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 519.7061994355024,
+   "blocked_starts": 0,
+   "session_h": 128.00000000000006,
+   "reuse_ratio": 0.4931733553992553,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 1,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 1.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.5,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 2,
+   "wall_s": 1.8286261558532715
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.7817433167196981,
+   "remote_frac": 0.21219243445049746,
+   "stall_frac": 0.006064248829804539,
+   "stalls_per_session_h": {
+    "1.0": 14.531250000000009,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 21.83129578729637,
+   "migrations": {
+    "started": 2288,
+    "completed": 1870,
+    "cancelled": 363,
+    "base_delta": 1411,
+    "base_full": 877,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 1830,
+    "p50": 17.843933884323633,
+    "p90": 76.55338954076706,
+    "p99": 170.33067559175151,
+    "mean": 33.90381006783387
+   },
+   "no_local_after_move_s": {
+    "n": 2289,
+    "p50": 19.154468875508428,
+    "p90": 81.5298547125758,
+    "p99": 226.80192943905558,
+    "mean": 36.23584018107439
+   },
+   "moves_reaching_local": 0.7903014416775884,
+   "moves": 2289,
+   "bytes_per_session_h_gb": {
+    "staging": 35.9541198825826,
+    "patch": 4.775868196869958,
+    "migration": 14.155483600496721
+   },
+   "peak_gbps": 13.08156976467751,
+   "mean_gbps": 7.805933750037252,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.4,
+   "mem_site_mean_gb": 27.88790912451916,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 536.5143904366262,
+   "blocked_starts": 0,
+   "session_h": 127.99999999999991,
+   "reuse_ratio": 0.6166958041958042,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 2,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 1.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.5,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 0,
+   "wall_s": 2.935347080230713
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.7872158848080286,
+   "remote_frac": 0.20652223896054375,
+   "stall_frac": 0.006261876231427512,
+   "stalls_per_session_h": {
+    "1.0": 14.992187499999996,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 22.542828025071575,
+   "migrations": {
+    "started": 2388,
+    "completed": 1923,
+    "cancelled": 407,
+    "base_delta": 1428,
+    "base_full": 960,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 1885,
+    "p50": 21.803810133416846,
+    "p90": 77.83568364230723,
+    "p99": 156.3670823906541,
+    "mean": 35.31549586120452
+   },
+   "no_local_after_move_s": {
+    "n": 2396,
+    "p50": 22.329992545039204,
+    "p90": 79.77583741541275,
+    "p99": 174.27358539022134,
+    "mean": 35.76698582747177
+   },
+   "moves_reaching_local": 0.7762938230383973,
+   "moves": 2396,
+   "bytes_per_session_h_gb": {
+    "patch": 6.027802678862891,
+    "migration": 15.320879710805748,
+    "staging": 37.69614154000942
+   },
+   "peak_gbps": 12.874915793429354,
+   "mean_gbps": 8.397486069998752,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.5,
+   "mem_site_mean_gb": 28.104768618936923,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 583.1931130000783,
+   "blocked_starts": 0,
+   "session_h": 128.00000000000003,
+   "reuse_ratio": 0.5979899497487438,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 2,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 1.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.5,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 1,
+   "wall_s": 3.325119972229004
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.8045157940257069,
+   "remote_frac": 0.18916836678542778,
+   "stall_frac": 0.006315839188865304,
+   "stalls_per_session_h": {
+    "1.0": 15.148437499999993,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 22.73702107991507,
+   "migrations": {
+    "started": 2414,
+    "completed": 1940,
+    "cancelled": 397,
+    "base_delta": 1450,
+    "base_full": 964,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 1919,
+    "p50": 19.45512800058532,
+    "p90": 79.11933681463233,
+    "p99": 150.02940804118498,
+    "mean": 34.25809639474133
+   },
+   "no_local_after_move_s": {
+    "n": 2357,
+    "p50": 20.636784638802055,
+    "p90": 78.21126605264817,
+    "p99": 151.45310286101267,
+    "mean": 34.208830246131896
+   },
+   "moves_reaching_local": 0.807382265591854,
+   "moves": 2357,
+   "bytes_per_session_h_gb": {
+    "staging": 38.1374349620696,
+    "patch": 4.9325870612986575,
+    "migration": 14.948416718590222
+   },
+   "peak_gbps": 13.262590004479666,
+   "mean_gbps": 8.251511287745164,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.5,
+   "mem_site_mean_gb": 28.290437209561794,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 580.5627275057153,
+   "blocked_starts": 0,
+   "session_h": 128.00000000000006,
+   "reuse_ratio": 0.6006628003314002,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 2,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 1.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.5,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 2,
+   "wall_s": 3.2053303718566895
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.7230171930751409,
+   "remote_frac": 0.27151147864459785,
+   "stall_frac": 0.005471328280261241,
+   "stalls_per_session_h": {
+    "1.0": 13.117187500000009,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 19.697227989642403,
+   "migrations": {
+    "started": 2254,
+    "completed": 1694,
+    "cancelled": 484,
+    "base_delta": 1259,
+    "base_full": 995,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 1652,
+    "p50": 26.933011777948195,
+    "p90": 112.54002014999378,
+    "p99": 241.8292136059208,
+    "mean": 46.900366299728965
+   },
+   "no_local_after_move_s": {
+    "n": 2230,
+    "p50": 29.034963422489454,
+    "p90": 114.29482790119619,
+    "p99": 246.56183876362138,
+    "mean": 48.43560503335424
+   },
+   "moves_reaching_local": 0.7260089686098655,
+   "moves": 2230,
+   "bytes_per_session_h_gb": {
+    "staging": 45.771213448077575,
+    "patch": 6.214864229792162,
+    "migration": 14.384744690290255
+   },
+   "peak_gbps": 13.183272371900305,
+   "mean_gbps": 9.439405847916019,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.6,
+   "mem_site_mean_gb": 28.501830479576952,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 747.7658010155243,
+   "blocked_starts": 0,
+   "session_h": 127.99999999999991,
+   "reuse_ratio": 0.5585625554569654,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 4,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 1.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.5,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 0,
+   "wall_s": 5.444917917251587
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.728704301018725,
+   "remote_frac": 0.26559947094061204,
+   "stall_frac": 0.005696228040662994,
+   "stalls_per_session_h": {
+    "1.0": 13.648437499999996,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 20.506487890608373,
+   "migrations": {
+    "started": 2374,
+    "completed": 1754,
+    "cancelled": 545,
+    "base_delta": 1293,
+    "base_full": 1081,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 1717,
+    "p50": 30.604940669182724,
+    "p90": 112.70501095832333,
+    "p99": 224.20039681904063,
+    "mean": 47.85394222215813
+   },
+   "no_local_after_move_s": {
+    "n": 2363,
+    "p50": 30.929823408529955,
+    "p90": 109.45536258197535,
+    "p99": 214.77748085252915,
+    "mean": 47.04970348886939
+   },
+   "moves_reaching_local": 0.7113838341091833,
+   "moves": 2363,
+   "bytes_per_session_h_gb": {
+    "patch": 7.126267831636461,
+    "migration": 15.526105605026613,
+    "staging": 47.6263245690779
+   },
+   "peak_gbps": 13.492934896066565,
+   "mean_gbps": 9.995192605261106,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.7,
+   "mem_site_mean_gb": 28.531829571670215,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 784.0278808135788,
+   "blocked_starts": 0,
+   "session_h": 128.00000000000003,
+   "reuse_ratio": 0.5446503791069924,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 4,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 1.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.5,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 1,
+   "wall_s": 5.895720958709717
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.7451172897258005,
+   "remote_frac": 0.24925495774008533,
+   "stall_frac": 0.005627752534114172,
+   "stalls_per_session_h": {
+    "1.0": 13.499999999999995,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 20.259975520735626,
+   "migrations": {
+    "started": 2375,
+    "completed": 1733,
+    "cancelled": 559,
+    "base_delta": 1278,
+    "base_full": 1097,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 1708,
+    "p50": 25.65378274133036,
+    "p90": 107.30369137017988,
+    "p99": 207.80359603609213,
+    "mean": 44.15049020415838
+   },
+   "no_local_after_move_s": {
+    "n": 2317,
+    "p50": 27.85771271228805,
+    "p90": 110.01494744650654,
+    "p99": 215.841283641033,
+    "mean": 45.43169953361299
+   },
+   "moves_reaching_local": 0.7280966767371602,
+   "moves": 2317,
+   "bytes_per_session_h_gb": {
+    "staging": 46.48014684898433,
+    "patch": 6.275193153249821,
+    "migration": 15.370906195013813
+   },
+   "peak_gbps": 13.218728425024976,
+   "mean_gbps": 9.68906612583069,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.65,
+   "mem_site_mean_gb": 28.7070952838447,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 770.3427964684241,
+   "blocked_starts": 0,
+   "session_h": 128.00000000000006,
+   "reuse_ratio": 0.5381052631578948,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 4,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 1.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.5,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 2,
+   "wall_s": 5.709533929824829
+  },
+  {
+   "method": "base",
+   "local_frac": 0.774230152483925,
+   "remote_frac": 0.2193320883811988,
+   "stall_frac": 0.006437759134876156,
+   "stalls_per_session_h": {
+    "1.0": 15.3828125,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 23.176161889028904,
+   "migrations": {
+    "started": 2419,
+    "completed": 1981,
+    "cancelled": 370,
+    "base_delta": 639,
+    "base_full": 1780,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 1946,
+    "p50": 26.785712871263968,
+    "p90": 66.0234109803896,
+    "p99": 158.11943360576697,
+    "mean": 35.70957326914424
+   },
+   "no_local_after_move_s": {
+    "n": 2413,
+    "p50": 25.998184262931318,
+    "p90": 68.4620275967909,
+    "p99": 208.42751670020152,
+    "mean": 36.483099037663614
+   },
+   "moves_reaching_local": 0.7961044343141318,
+   "moves": 2413,
+   "bytes_per_session_h_gb": {
+    "patch": 5.6564464385127495,
+    "migration": 26.431085198341957
+   },
+   "peak_gbps": 10.00315965066187,
+   "mean_gbps": 4.563560055019306,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 21.343841085674594,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 554.0012340287485,
+   "blocked_starts": 0,
+   "session_h": 128.0,
+   "reuse_ratio": 0.26415874328234806,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 1,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 1.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.8,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 0,
+   "wall_s": 1.1159768104553223
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.7596420123326996,
+   "remote_frac": 0.23410000404907066,
+   "stall_frac": 0.00625798361822981,
+   "stalls_per_session_h": {
+    "1.0": 14.96875,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 22.528962984905075,
+   "migrations": {
+    "started": 2395,
+    "completed": 1928,
+    "cancelled": 392,
+    "base_delta": 1139,
+    "base_full": 1256,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 1890,
+    "p50": 26.08291473799727,
+    "p90": 78.41941972705217,
+    "p99": 179.87129712030492,
+    "mean": 37.67007530059858
+   },
+   "no_local_after_move_s": {
+    "n": 2390,
+    "p50": 25.70129116916587,
+    "p90": 83.04484002419576,
+    "p99": 224.5651603981487,
+    "mean": 39.04598525521961
+   },
+   "moves_reaching_local": 0.7820083682008369,
+   "moves": 2390,
+   "bytes_per_session_h_gb": {
+    "staging": 23.203758746217005,
+    "patch": 6.067710783982304,
+    "migration": 19.250794418878723
+   },
+   "peak_gbps": 12.531702856771096,
+   "mean_gbps": 6.9009442060910855,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.3,
+   "mem_site_mean_gb": 26.60443182943397,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 596.3746145308146,
+   "blocked_starts": 0,
+   "session_h": 128.0,
+   "reuse_ratio": 0.4755741127348643,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 1,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 1.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.8,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 0,
+   "wall_s": 2.1789982318878174
+  },
+  {
+   "method": "base",
+   "local_frac": 0.7994525403656124,
+   "remote_frac": 0.1942832419653978,
+   "stall_frac": 0.006264217668989749,
+   "stalls_per_session_h": {
+    "1.0": 15.007812499999993,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 22.55255287137378,
+   "migrations": {
+    "started": 2300,
+    "completed": 1926,
+    "cancelled": 316,
+    "base_delta": 630,
+    "base_full": 1670,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 1893,
+    "p50": 25.54374896688114,
+    "p90": 60.23247190983648,
+    "p99": 138.76776135054388,
+    "mean": 33.22253646611004
+   },
+   "no_local_after_move_s": {
+    "n": 2286,
+    "p50": 25.08327208299761,
+    "p90": 61.6684270844662,
+    "p99": 213.651223987325,
+    "mean": 34.36776197108625
+   },
+   "moves_reaching_local": 0.8193350831146107,
+   "moves": 2286,
+   "bytes_per_session_h_gb": {
+    "patch": 4.5117490122939445,
+    "migration": 25.13643843187417
+   },
+   "peak_gbps": 10.568805447080242,
+   "mean_gbps": 4.216631103170604,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 22.178083766266866,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 495.1007249650173,
+   "blocked_starts": 0,
+   "session_h": 128.00000000000006,
+   "reuse_ratio": 0.27391304347826084,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 1,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 1.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.8,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 1,
+   "wall_s": 0.9538679122924805
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.7926077564016423,
+   "remote_frac": 0.2012029101008142,
+   "stall_frac": 0.006189333497543543,
+   "stalls_per_session_h": {
+    "1.0": 14.828124999999993,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 22.281819564596365,
+   "migrations": {
+    "started": 2304,
+    "completed": 1901,
+    "cancelled": 336,
+    "base_delta": 1109,
+    "base_full": 1195,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 1867,
+    "p50": 24.466784864150213,
+    "p90": 67.40500486000201,
+    "p99": 163.6186333968135,
+    "mean": 34.2596164510862
+   },
+   "no_local_after_move_s": {
+    "n": 2283,
+    "p50": 24.582668047401057,
+    "p90": 69.57568898305271,
+    "p99": 216.41573320597763,
+    "mean": 35.694581621805426
+   },
+   "moves_reaching_local": 0.8098992553657468,
+   "moves": 2283,
+   "bytes_per_session_h_gb": {
+    "patch": 4.718824312633137,
+    "migration": 18.535065363152654,
+    "staging": 21.936919155641053
+   },
+   "peak_gbps": 13.065173453775582,
+   "mean_gbps": 6.427137256025086,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.2,
+   "mem_site_mean_gb": 27.031970576927716,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 513.5589284144703,
+   "blocked_starts": 0,
+   "session_h": 128.00000000000006,
+   "reuse_ratio": 0.4813368055555556,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 1,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 1.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.8,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 1,
+   "wall_s": 1.8881919384002686
+  },
+  {
+   "method": "base",
+   "local_frac": 0.8164549309094011,
+   "remote_frac": 0.17699413067584555,
+   "stall_frac": 0.0065509384147532865,
+   "stalls_per_session_h": {
+    "1.0": 15.710937499999993,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 23.583378293111775,
+   "migrations": {
+    "started": 2390,
+    "completed": 2017,
+    "cancelled": 337,
+    "base_delta": 706,
+    "base_full": 1684,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 1992,
+    "p50": 25.606872533156093,
+    "p90": 57.17592855123894,
+    "p99": 121.81281950187076,
+    "mean": 31.83790083555971
+   },
+   "no_local_after_move_s": {
+    "n": 2400,
+    "p50": 24.668417542113048,
+    "p90": 56.38965277579382,
+    "p99": 128.61916435212606,
+    "mean": 30.938515606601904
+   },
+   "moves_reaching_local": 0.8216666666666667,
+   "moves": 2400,
+   "bytes_per_session_h_gb": {
+    "patch": 4.184936275472169,
+    "migration": 25.454122712542688
+   },
+   "peak_gbps": 9.52483492676109,
+   "mean_gbps": 4.2153328338510425,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 23.38719592016207,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 492.9443182276331,
+   "blocked_starts": 0,
+   "session_h": 128.00000000000006,
+   "reuse_ratio": 0.295397489539749,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 1,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 1.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.8,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 2,
+   "wall_s": 0.9516777992248535
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.8005288934474354,
+   "remote_frac": 0.1930527297791619,
+   "stall_frac": 0.00641837677340273,
+   "stalls_per_session_h": {
+    "1.0": 15.398437499999993,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 23.10615638424978,
+   "migrations": {
+    "started": 2395,
+    "completed": 1976,
+    "cancelled": 370,
+    "base_delta": 1210,
+    "base_full": 1185,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 1935,
+    "p50": 24.30029338983377,
+    "p90": 70.48709100779524,
+    "p99": 146.7567416009224,
+    "mean": 32.92657419696702
+   },
+   "no_local_after_move_s": {
+    "n": 2374,
+    "p50": 24.098547258062354,
+    "p90": 70.18559188450399,
+    "p99": 153.56451141807702,
+    "mean": 33.11838370755619
+   },
+   "moves_reaching_local": 0.8045492839090144,
+   "moves": 2374,
+   "bytes_per_session_h_gb": {
+    "patch": 4.583303261436477,
+    "staging": 22.948854380794398,
+    "migration": 18.39290092708374
+   },
+   "peak_gbps": 11.541954763550404,
+   "mean_gbps": 6.5315638854135925,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.25,
+   "mem_site_mean_gb": 27.310528488016764,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 530.1546047712882,
+   "blocked_starts": 0,
+   "session_h": 128.00000000000006,
+   "reuse_ratio": 0.5052192066805845,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 1,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 1.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.8,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 2,
+   "wall_s": 1.9946691989898682
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.745505473496392,
+   "remote_frac": 0.24846238984609179,
+   "stall_frac": 0.0060321366575162485,
+   "stalls_per_session_h": {
+    "1.0": 14.421875,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 21.715905453689146,
+   "migrations": {
+    "started": 2391,
+    "completed": 1863,
+    "cancelled": 452,
+    "base_delta": 1388,
+    "base_full": 1003,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 1832,
+    "p50": 24.74760988455273,
+    "p90": 90.70987556990895,
+    "p99": 163.61843852847232,
+    "mean": 39.24516008878802
+   },
+   "no_local_after_move_s": {
+    "n": 2390,
+    "p50": 25.76464139877953,
+    "p90": 94.01450926418511,
+    "p99": 210.86301117471112,
+    "mean": 41.28303706645255
+   },
+   "moves_reaching_local": 0.7560669456066945,
+   "moves": 2390,
+   "bytes_per_session_h_gb": {
+    "staging": 37.32499870383722,
+    "patch": 6.436819906375274,
+    "migration": 15.883581436798035
+   },
+   "peak_gbps": 12.511155373899786,
+   "mean_gbps": 8.482901340019009,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.5,
+   "mem_site_mean_gb": 27.901846192542642,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 642.3521433765188,
+   "blocked_starts": 0,
+   "session_h": 128.0,
+   "reuse_ratio": 0.5805102467586783,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 2,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 1.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.8,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 0,
+   "wall_s": 3.5094311237335205
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.7804925004106233,
+   "remote_frac": 0.21337361275786357,
+   "stall_frac": 0.006133886831513004,
+   "stalls_per_session_h": {
+    "1.0": 14.703124999999993,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 22.083660313867778,
+   "migrations": {
+    "started": 2295,
+    "completed": 1884,
+    "cancelled": 344,
+    "base_delta": 1364,
+    "base_full": 931,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 1845,
+    "p50": 22.670837214332096,
+    "p90": 81.22560644182977,
+    "p99": 176.21538195576068,
+    "mean": 36.526543207286835
+   },
+   "no_local_after_move_s": {
+    "n": 2266,
+    "p50": 23.003935015938623,
+    "p90": 82.41818345438242,
+    "p99": 213.8638708835806,
+    "mean": 37.92072903905096
+   },
+   "moves_reaching_local": 0.8040600176522507,
+   "moves": 2266,
+   "bytes_per_session_h_gb": {
+    "staging": 36.923924064525536,
+    "patch": 5.106395605708495,
+    "migration": 15.049804847407268
+   },
+   "peak_gbps": 13.002072884862576,
+   "mean_gbps": 8.118062153620054,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.45,
+   "mem_site_mean_gb": 28.10287448357659,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 559.7979942455021,
+   "blocked_starts": 0,
+   "session_h": 128.00000000000006,
+   "reuse_ratio": 0.5943355119825708,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 2,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 1.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.8,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 1,
+   "wall_s": 3.137160062789917
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.7834404810231139,
+   "remote_frac": 0.2102425950393502,
+   "stall_frac": 0.0063169239375358305,
+   "stalls_per_session_h": {
+    "1.0": 15.164062499999993,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 22.740926175128962,
+   "migrations": {
+    "started": 2390,
+    "completed": 1946,
+    "cancelled": 385,
+    "base_delta": 1473,
+    "base_full": 917,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 1928,
+    "p50": 22.508454058957795,
+    "p90": 82.50876904030974,
+    "p99": 175.26561013946048,
+    "mean": 36.136749935194196
+   },
+   "no_local_after_move_s": {
+    "n": 2377,
+    "p50": 22.63560889623659,
+    "p90": 82.59822375125896,
+    "p99": 177.43993366390896,
+    "mean": 36.28270723628879
+   },
+   "moves_reaching_local": 0.8031131678586454,
+   "moves": 2377,
+   "bytes_per_session_h_gb": {
+    "staging": 38.649023773680256,
+    "patch": 5.018018746212006,
+    "migration": 14.741755957028609
+   },
+   "peak_gbps": 12.344251263262864,
+   "mean_gbps": 8.307029116717795,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.5,
+   "mem_site_mean_gb": 28.450161625611756,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 579.6234191877928,
+   "blocked_starts": 0,
+   "session_h": 128.00000000000006,
+   "reuse_ratio": 0.6163179916317991,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 2,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 1.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.8,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 2,
+   "wall_s": 3.4056508541107178
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.6789470335347365,
+   "remote_frac": 0.3156231060586041,
+   "stall_frac": 0.005429860406659377,
+   "stalls_per_session_h": {
+    "1.0": 12.984375,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 19.54769037932831,
+   "migrations": {
+    "started": 2347,
+    "completed": 1678,
+    "cancelled": 577,
+    "base_delta": 1240,
+    "base_full": 1107,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 1649,
+    "p50": 33.327073623380784,
+    "p90": 126.42240987300193,
+    "p99": 230.90404398941064,
+    "mean": 52.50264447694338
+   },
+   "no_local_after_move_s": {
+    "n": 2337,
+    "p50": 34.18837617391546,
+    "p90": 127.11572173615968,
+    "p99": 251.95510488125342,
+    "mean": 53.832952228577675
+   },
+   "moves_reaching_local": 0.6910569105691057,
+   "moves": 2337,
+   "bytes_per_session_h_gb": {
+    "staging": 46.7309623674259,
+    "patch": 8.181840809952856,
+    "migration": 15.851810802196205
+   },
+   "peak_gbps": 13.243450708913246,
+   "mean_gbps": 10.064300654873051,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.7,
+   "mem_site_mean_gb": 28.36289393466435,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 840.918000389894,
+   "blocked_starts": 0,
+   "session_h": 128.0,
+   "reuse_ratio": 0.5283340434597358,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 4,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 1.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.8,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 0,
+   "wall_s": 5.988058090209961
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.720108049402352,
+   "remote_frac": 0.2743094483537845,
+   "stall_frac": 0.0055825022438634585,
+   "stalls_per_session_h": {
+    "1.0": 13.382812499999995,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 20.10006117168884,
+   "migrations": {
+    "started": 2288,
+    "completed": 1723,
+    "cancelled": 479,
+    "base_delta": 1246,
+    "base_full": 1042,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 1682,
+    "p50": 30.40013815486418,
+    "p90": 113.79612027999428,
+    "p99": 242.73401926496263,
+    "mean": 49.85328450877828
+   },
+   "no_local_after_move_s": {
+    "n": 2235,
+    "p50": 31.112739139301084,
+    "p90": 115.47517816823893,
+    "p99": 242.73401926496263,
+    "mean": 49.89472671668799
+   },
+   "moves_reaching_local": 0.7387024608501118,
+   "moves": 2235,
+   "bytes_per_session_h_gb": {
+    "staging": 46.78090545671534,
+    "patch": 6.679241408683287,
+    "migration": 15.129375564998394
+   },
+   "peak_gbps": 13.879407072411011,
+   "mean_gbps": 9.754954301212022,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.65,
+   "mem_site_mean_gb": 28.554210458738606,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 768.2741575388819,
+   "blocked_starts": 0,
+   "session_h": 128.00000000000006,
+   "reuse_ratio": 0.5445804195804196,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 4,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 1.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.8,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 1,
+   "wall_s": 5.624651670455933
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.7269481258273871,
+   "remote_frac": 0.26729584312232557,
+   "stall_frac": 0.005756031050287345,
+   "stalls_per_session_h": {
+    "1.0": 13.804687499999995,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 20.721711781034404,
+   "migrations": {
+    "started": 2364,
+    "completed": 1773,
+    "cancelled": 516,
+    "base_delta": 1318,
+    "base_full": 1046,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 1748,
+    "p50": 29.108188032779253,
+    "p90": 111.62494536216445,
+    "p99": 212.71397310632892,
+    "mean": 46.929237057443224
+   },
+   "no_local_after_move_s": {
+    "n": 2342,
+    "p50": 30.0205569264499,
+    "p90": 108.42214998168583,
+    "p99": 210.15572191934825,
+    "mean": 46.35650303104524
+   },
+   "moves_reaching_local": 0.7365499573014518,
+   "moves": 2342,
+   "bytes_per_session_h_gb": {
+    "staging": 48.97594481134946,
+    "patch": 6.350011975507937,
+    "migration": 15.114868224317757
+   },
+   "peak_gbps": 13.50321800696316,
+   "mean_gbps": 10.01825066825611,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.7,
+   "mem_site_mean_gb": 28.80008297899755,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 759.5261123525573,
+   "blocked_starts": 0,
+   "session_h": 128.00000000000006,
+   "reuse_ratio": 0.5575296108291032,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 4,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 1.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.8,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 2,
+   "wall_s": 6.354265213012695
+  },
+  {
+   "method": "base",
+   "local_frac": 0.7578611639085743,
+   "remote_frac": 0.23618325075137112,
+   "stall_frac": 0.005955585340054555,
+   "stalls_per_session_h": {
+    "1.0": 14.273437500000004,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 21.440176969466638,
+   "migrations": {
+    "started": 2264,
+    "completed": 1841,
+    "cancelled": 368,
+    "base_delta": 582,
+    "base_full": 1682,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 1804,
+    "p50": 27.774184802861782,
+    "p90": 75.08242349643751,
+    "p99": 189.47033751843537,
+    "mean": 39.2805433168968
+   },
+   "no_local_after_move_s": {
+    "n": 2305,
+    "p50": 26.841224549440994,
+    "p90": 81.13294880286594,
+    "p99": 225.16599742547533,
+    "mean": 40.36956503060404
+   },
+   "moves_reaching_local": 0.7691973969631236,
+   "moves": 2305,
+   "bytes_per_session_h_gb": {
+    "patch": 4.916061506664554,
+    "migration": 24.588078377558094
+   },
+   "peak_gbps": 8.693295100973891,
+   "mean_gbps": 4.196144339089426,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 21.509148265688992,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 545.3840846173474,
+   "blocked_starts": 0,
+   "session_h": 127.99999999999997,
+   "reuse_ratio": 0.2570671378091873,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 1,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 1.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 1.0,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 0,
+   "wall_s": 1.081920862197876
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.7521161575608781,
+   "remote_frac": 0.2419935053045202,
+   "stall_frac": 0.00589033713460163,
+   "stalls_per_session_h": {
+    "1.0": 14.109375000000004,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 21.205351518991417,
+   "migrations": {
+    "started": 2253,
+    "completed": 1816,
+    "cancelled": 377,
+    "base_delta": 1112,
+    "base_full": 1141,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 1770,
+    "p50": 26.185899707165845,
+    "p90": 83.86164889723295,
+    "p99": 201.3333018406929,
+    "mean": 39.04603867312139
+   },
+   "no_local_after_move_s": {
+    "n": 2296,
+    "p50": 26.095060168298005,
+    "p90": 89.08443946139687,
+    "p99": 225.53277707958478,
+    "mean": 41.429575395695736
+   },
+   "moves_reaching_local": 0.7608885017421603,
+   "moves": 2296,
+   "bytes_per_session_h_gb": {
+    "staging": 23.05954152455534,
+    "patch": 5.059672653037599,
+    "migration": 17.403246906147725
+   },
+   "peak_gbps": 11.154053303849233,
+   "mean_gbps": 6.474305576354176,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.2,
+   "mem_site_mean_gb": 27.131196486424486,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 553.3216313310556,
+   "blocked_starts": 0,
+   "session_h": 127.99999999999997,
+   "reuse_ratio": 0.4935641367066134,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 1,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 1.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 1.0,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 0,
+   "wall_s": 2.0819571018218994
+  },
+  {
+   "method": "base",
+   "local_frac": 0.7897110459407702,
+   "remote_frac": 0.203903772900329,
+   "stall_frac": 0.006385181158900784,
+   "stalls_per_session_h": {
+    "1.0": 15.289062500000004,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 22.986652172042785,
+   "migrations": {
+    "started": 2330,
+    "completed": 1963,
+    "cancelled": 322,
+    "base_delta": 723,
+    "base_full": 1607,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 1932,
+    "p50": 26.255025346572438,
+    "p90": 64.41144113388054,
+    "p99": 149.04475723470932,
+    "mean": 35.03575358504888
+   },
+   "no_local_after_move_s": {
+    "n": 2382,
+    "p50": 25.606872533156093,
+    "p90": 65.28288978261025,
+    "p99": 177.85714156272843,
+    "mean": 34.96303957654105
+   },
+   "moves_reaching_local": 0.8022670025188917,
+   "moves": 2382,
+   "bytes_per_session_h_gb": {
+    "patch": 4.671368592979018,
+    "migration": 24.413945382458152
+   },
+   "peak_gbps": 10.000000000000002,
+   "mean_gbps": 4.136577987617681,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 22.136492132568204,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 491.4214785457497,
+   "blocked_starts": 0,
+   "session_h": 127.99999999999997,
+   "reuse_ratio": 0.31030042918454936,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 1,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 1.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 1.0,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 1,
+   "wall_s": 1.0374939441680908
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.7690751397690079,
+   "remote_frac": 0.2246536297646188,
+   "stall_frac": 0.006271230466373274,
+   "stalls_per_session_h": {
+    "1.0": 15.015625000000004,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 22.576504688983647,
+   "migrations": {
+    "started": 2330,
+    "completed": 1928,
+    "cancelled": 346,
+    "base_delta": 1209,
+    "base_full": 1121,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 1895,
+    "p50": 26.895729453903186,
+    "p90": 80.92065030486629,
+    "p99": 158.36198116402647,
+    "mean": 38.081448463608034
+   },
+   "no_local_after_move_s": {
+    "n": 2372,
+    "p50": 25.975225233143647,
+    "p90": 82.79109538021157,
+    "p99": 203.48046391448588,
+    "mean": 38.40485916145421
+   },
+   "moves_reaching_local": 0.7904721753794266,
+   "moves": 2372,
+   "bytes_per_session_h_gb": {
+    "staging": 24.103550759311695,
+    "patch": 5.235275445030044,
+    "migration": 17.712082208717938
+   },
+   "peak_gbps": 12.378649480545022,
+   "mean_gbps": 6.691684752079552,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.25,
+   "mem_site_mean_gb": 27.475787493514115,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 546.1659536667755,
+   "blocked_starts": 0,
+   "session_h": 127.99999999999997,
+   "reuse_ratio": 0.5188841201716738,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 1,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 1.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 1.0,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 1,
+   "wall_s": 2.2649307250976562
+  },
+  {
+   "method": "base",
+   "local_frac": 0.7908546849684202,
+   "remote_frac": 0.20274683620391915,
+   "stall_frac": 0.006398478827660764,
+   "stalls_per_session_h": {
+    "1.0": 15.328125,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 23.034599925006308,
+   "migrations": {
+    "started": 2408,
+    "completed": 1965,
+    "cancelled": 384,
+    "base_delta": 696,
+    "base_full": 1712,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 1945,
+    "p50": 27.337985340716386,
+    "p90": 63.703808738304815,
+    "p99": 148.58788990501034,
+    "mean": 35.71985950553132
+   },
+   "no_local_after_move_s": {
+    "n": 2431,
+    "p50": 25.998184262933137,
+    "p90": 63.84353721025218,
+    "p99": 185.0601653908775,
+    "mean": 34.60390258789283
+   },
+   "moves_reaching_local": 0.7926779103249691,
+   "moves": 2431,
+   "bytes_per_session_h_gb": {
+    "patch": 4.756204714625881,
+    "migration": 25.26629914479269
+   },
+   "peak_gbps": 9.662754465980168,
+   "mean_gbps": 4.269867215561711,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 21.035355340670606,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 518.4519122534922,
+   "blocked_starts": 0,
+   "session_h": 128.0,
+   "reuse_ratio": 0.28903654485049834,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 1,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 1.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 1.0,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 2,
+   "wall_s": 0.9929380416870117
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.7807178160507553,
+   "remote_frac": 0.21290039461988364,
+   "stall_frac": 0.0063817893293609965,
+   "stalls_per_session_h": {
+    "1.0": 15.2890625,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 22.97444158569959,
+   "migrations": {
+    "started": 2417,
+    "completed": 1960,
+    "cancelled": 400,
+    "base_delta": 1254,
+    "base_full": 1163,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 1929,
+    "p50": 25.45613904344691,
+    "p90": 79.51552441957847,
+    "p99": 181.23954200563594,
+    "mean": 37.09878089858277
+   },
+   "no_local_after_move_s": {
+    "n": 2436,
+    "p50": 24.62312656148879,
+    "p90": 78.1259809585581,
+    "p99": 203.3584348861691,
+    "mean": 36.16744151993691
+   },
+   "moves_reaching_local": 0.7820197044334976,
+   "moves": 2436,
+   "bytes_per_session_h_gb": {
+    "patch": 5.132415866478219,
+    "staging": 24.530172786305375,
+    "migration": 18.019872247175417
+   },
+   "peak_gbps": 11.783366552976386,
+   "mean_gbps": 6.781505550216319,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.3,
+   "mem_site_mean_gb": 27.108396943759054,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 549.5961393269661,
+   "blocked_starts": 0,
+   "session_h": 128.0,
+   "reuse_ratio": 0.5188249896565991,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 1,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 1.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 1.0,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 2,
+   "wall_s": 2.0819828510284424
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.7387534632237451,
+   "remote_frac": 0.2554610794105266,
+   "stall_frac": 0.005785457365728261,
+   "stalls_per_session_h": {
+    "1.0": 13.859375000000004,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 20.82778182426485,
+   "migrations": {
+    "started": 2229,
+    "completed": 1783,
+    "cancelled": 385,
+    "base_delta": 1350,
+    "base_full": 879,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 1749,
+    "p50": 24.634623778092646,
+    "p90": 91.59226029122237,
+    "p99": 218.98840603006556,
+    "mean": 40.89857477039368
+   },
+   "no_local_after_move_s": {
+    "n": 2285,
+    "p50": 25.32250151399421,
+    "p90": 98.03542033825806,
+    "p99": 247.39204857844743,
+    "mean": 43.66798580222754
+   },
+   "moves_reaching_local": 0.7549234135667396,
+   "moves": 2285,
+   "bytes_per_session_h_gb": {
+    "patch": 5.019500273096145,
+    "migration": 13.675873375809,
+    "staging": 37.72669886486817
+   },
+   "peak_gbps": 12.746896525881976,
+   "mean_gbps": 8.024472535292222,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.45,
+   "mem_site_mean_gb": 28.176513842494714,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 568.3652141567391,
+   "blocked_starts": 0,
+   "session_h": 127.99999999999997,
+   "reuse_ratio": 0.6056527590847914,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 2,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 1.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 1.0,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 0,
+   "wall_s": 3.1285717487335205
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.7555165018155842,
+   "remote_frac": 0.23837749350479065,
+   "stall_frac": 0.006106004679625238,
+   "stalls_per_session_h": {
+    "1.0": 14.632812500000004,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 21.981616846650855,
+   "migrations": {
+    "started": 2331,
+    "completed": 1880,
+    "cancelled": 395,
+    "base_delta": 1434,
+    "base_full": 897,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 1848,
+    "p50": 25.558229211989783,
+    "p90": 90.44054995252463,
+    "p99": 168.80171611325204,
+    "mean": 39.801279197782755
+   },
+   "no_local_after_move_s": {
+    "n": 2368,
+    "p50": 25.414095440028177,
+    "p90": 91.34885549058754,
+    "p99": 207.9530671787561,
+    "mean": 40.65776398059608
+   },
+   "moves_reaching_local": 0.7702702702702703,
+   "moves": 2368,
+   "bytes_per_session_h_gb": {
+    "patch": 5.535596239578049,
+    "staging": 39.356931713093466,
+    "migration": 14.514758261343644
+   },
+   "peak_gbps": 13.591017514737196,
+   "mean_gbps": 8.449036261548653,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.5,
+   "mem_site_mean_gb": 28.589536906857482,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 588.0538572312926,
+   "blocked_starts": 0,
+   "session_h": 127.99999999999997,
+   "reuse_ratio": 0.6151866151866152,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 2,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 1.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 1.0,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 1,
+   "wall_s": 3.477900981903076
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.7646860130150133,
+   "remote_frac": 0.2292292271499822,
+   "stall_frac": 0.006084759835004477,
+   "stalls_per_session_h": {
+    "1.0": 14.578125,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 21.905135406016072,
+   "migrations": {
+    "started": 2392,
+    "completed": 1872,
+    "cancelled": 454,
+    "base_delta": 1429,
+    "base_full": 963,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 1845,
+    "p50": 24.335100294980293,
+    "p90": 91.24195783782852,
+    "p99": 205.90177516404856,
+    "mean": 40.41811762629731
+   },
+   "no_local_after_move_s": {
+    "n": 2408,
+    "p50": 24.32245396831695,
+    "p90": 87.43990182369089,
+    "p99": 207.3231787403065,
+    "mean": 39.18293460471459
+   },
+   "moves_reaching_local": 0.7549833887043189,
+   "moves": 2408,
+   "bytes_per_session_h_gb": {
+    "staging": 38.59225461997553,
+    "patch": 5.604683979517873,
+    "migration": 15.074721389483898
+   },
+   "peak_gbps": 13.298565903523878,
+   "mean_gbps": 8.429747198432343,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.5,
+   "mem_site_mean_gb": 28.34463360798103,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 610.0004944975708,
+   "blocked_starts": 0,
+   "session_h": 128.0,
+   "reuse_ratio": 0.5974080267558528,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 2,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 1.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 1.0,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 2,
+   "wall_s": 3.358649969100952
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.6823864378328408,
+   "remote_frac": 0.3123285524770167,
+   "stall_frac": 0.005285009690142512,
+   "stalls_per_session_h": {
+    "1.0": 12.671875000000004,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 19.031350266081535,
+   "migrations": {
+    "started": 2202,
+    "completed": 1635,
+    "cancelled": 494,
+    "base_delta": 1224,
+    "base_full": 978,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 1599,
+    "p50": 32.67091797395233,
+    "p90": 124.04598558935413,
+    "p99": 248.9737353660464,
+    "mean": 53.242160361830464
+   },
+   "no_local_after_move_s": {
+    "n": 2265,
+    "p50": 33.517717240138154,
+    "p90": 126.11974629948872,
+    "p99": 257.358444413313,
+    "mean": 54.421946126968685
+   },
+   "moves_reaching_local": 0.6900662251655629,
+   "moves": 2265,
+   "bytes_per_session_h_gb": {
+    "patch": 6.349736634008141,
+    "migration": 14.237095453262611,
+    "staging": 46.56088399077807
+   },
+   "peak_gbps": 13.518361105514717,
+   "mean_gbps": 9.549897397766872,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.65,
+   "mem_site_mean_gb": 28.56716223908391,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 750.7573234984709,
+   "blocked_starts": 0,
+   "session_h": 127.99999999999997,
+   "reuse_ratio": 0.555858310626703,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 4,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 1.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 1.0,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 0,
+   "wall_s": 5.289484739303589
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.698369347098629,
+   "remote_frac": 0.2960724821895534,
+   "stall_frac": 0.005558170711817582,
+   "stalls_per_session_h": {
+    "1.0": 13.312500000000004,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 20.00954540774328,
+   "migrations": {
+    "started": 2265,
+    "completed": 1711,
+    "cancelled": 478,
+    "base_delta": 1287,
+    "base_full": 978,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 1674,
+    "p50": 33.98768790312715,
+    "p90": 125.39059627984898,
+    "p99": 228.15004581662106,
+    "mean": 52.97678378337379
+   },
+   "no_local_after_move_s": {
+    "n": 2317,
+    "p50": 33.462413657748584,
+    "p90": 122.38854526585601,
+    "p99": 231.32532923132658,
+    "mean": 51.871050242687545
+   },
+   "moves_reaching_local": 0.7121277514026759,
+   "moves": 2317,
+   "bytes_per_session_h_gb": {
+    "staging": 48.812199413520496,
+    "patch": 6.965525109708939,
+    "migration": 14.620535535167873
+   },
+   "peak_gbps": 14.41505727488649,
+   "mean_gbps": 10.01219698608306,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.7,
+   "mem_site_mean_gb": 28.989912926731087,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 765.8049416899813,
+   "blocked_starts": 0,
+   "session_h": 127.99999999999997,
+   "reuse_ratio": 0.5682119205298013,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 4,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 1.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 1.0,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 1,
+   "wall_s": 5.860148906707764
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.6940300948007201,
+   "remote_frac": 0.3004482036355165,
+   "stall_frac": 0.0055217015637634495,
+   "stalls_per_session_h": {
+    "1.0": 13.234375,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 19.878320932854752,
+   "migrations": {
+    "started": 2364,
+    "completed": 1705,
+    "cancelled": 579,
+    "base_delta": 1288,
+    "base_full": 1076,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 1672,
+    "p50": 32.10869295199609,
+    "p90": 124.35194589257299,
+    "p99": 245.07291784835752,
+    "mean": 53.11959706956034
+   },
+   "no_local_after_move_s": {
+    "n": 2387,
+    "p50": 32.44978717603044,
+    "p90": 120.89988110002014,
+    "p99": 262.7211169095417,
+    "mean": 51.86140622574264
+   },
+   "moves_reaching_local": 0.6870548806032677,
+   "moves": 2387,
+   "bytes_per_session_h_gb": {
+    "staging": 48.693794603635865,
+    "patch": 6.8742944791773555,
+    "migration": 15.22251966713279
+   },
+   "peak_gbps": 13.94286331648645,
+   "mean_gbps": 10.06799768888064,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.7,
+   "mem_site_mean_gb": 28.710579895701823,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 809.0655521811332,
+   "blocked_starts": 0,
+   "session_h": 128.0,
+   "reuse_ratio": 0.544839255499154,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 4,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 1.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 1.0,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 2,
+   "wall_s": 5.986622333526611
+  },
+  {
+   "method": "base",
+   "local_frac": 0.9103289835531694,
+   "remote_frac": 0.08208986185837683,
+   "stall_frac": 0.007581154588453746,
+   "stalls_per_session_h": {
+    "1.0": 18.156249999999996,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 27.29215651843345,
+   "migrations": {
+    "started": 2471,
+    "completed": 2326,
+    "cancelled": 122,
+    "base_delta": 991,
+    "base_full": 1480,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2294,
+    "p50": 8.929144715191796,
+    "p90": 9.412464560868102,
+    "p99": 117.57103772543087,
+    "mean": 13.25437451922354
+   },
+   "no_local_after_move_s": {
+    "n": 2488,
+    "p50": 8.905156236588482,
+    "p90": 9.89665492406857,
+    "p99": 114.304158151107,
+    "mean": 13.106190323238014
+   },
+   "moves_reaching_local": 0.9163987138263665,
+   "moves": 2488,
+   "bytes_per_session_h_gb": {
+    "patch": 1.4959078758307165,
+    "migration": 24.794336065889613
+   },
+   "peak_gbps": 40.238446161201544,
+   "mean_gbps": 3.739056916155758,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 21.82525761309334,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 167.42152806380722,
+   "blocked_starts": 0,
+   "session_h": 128.00000000000003,
+   "reuse_ratio": 0.4010522055847835,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 1,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 10.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.0,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 0,
+   "wall_s": 0.4322080612182617
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.9102906148407802,
+   "remote_frac": 0.08212823057076604,
+   "stall_frac": 0.007581154588453744,
+   "stalls_per_session_h": {
+    "1.0": 18.156249999999996,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 27.29215651843345,
+   "migrations": {
+    "started": 2471,
+    "completed": 2326,
+    "cancelled": 122,
+    "base_delta": 1413,
+    "base_full": 1058,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2294,
+    "p50": 8.929144715191796,
+    "p90": 9.307681256457727,
+    "p99": 117.57103772543087,
+    "mean": 13.259472762172164
+   },
+   "no_local_after_move_s": {
+    "n": 2488,
+    "p50": 8.905156236588482,
+    "p90": 9.982504938117017,
+    "p99": 114.71290917053875,
+    "mean": 13.109943308614481
+   },
+   "moves_reaching_local": 0.9163987138263665,
+   "moves": 2488,
+   "bytes_per_session_h_gb": {
+    "patch": 1.497679858010898,
+    "migration": 18.95369299544162,
+    "staging": 22.531801808560722
+   },
+   "peak_gbps": 50.19600352710046,
+   "mean_gbps": 6.11316261859743,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 26.076831421064703,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 167.48509080023052,
+   "blocked_starts": 0,
+   "session_h": 128.00000000000003,
+   "reuse_ratio": 0.5718332658842574,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 1,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 10.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.0,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 0,
+   "wall_s": 0.5660994052886963
+  },
+  {
+   "method": "base",
+   "local_frac": 0.9134994614283865,
+   "remote_frac": 0.07885744088263147,
+   "stall_frac": 0.007643097688981988,
+   "stalls_per_session_h": {
+    "1.0": 18.296875,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 27.515151680335155,
+   "migrations": {
+    "started": 2449,
+    "completed": 2342,
+    "cancelled": 92,
+    "base_delta": 1028,
+    "base_full": 1421,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2304,
+    "p50": 8.929144715191796,
+    "p90": 9.114846249073707,
+    "p99": 69.86960241787529,
+    "mean": 11.385956616944128
+   },
+   "no_local_after_move_s": {
+    "n": 2480,
+    "p50": 8.929144715191796,
+    "p90": 9.610767287126691,
+    "p99": 110.28290644871413,
+    "mean": 12.843147707022808
+   },
+   "moves_reaching_local": 0.9225806451612903,
+   "moves": 2480,
+   "bytes_per_session_h_gb": {
+    "patch": 1.563311223216536,
+    "migration": 24.211686004150565
+   },
+   "peak_gbps": 40.24567338062264,
+   "mean_gbps": 3.6657773834477565,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 22.21726160675057,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 166.97740632635282,
+   "blocked_starts": 0,
+   "session_h": 128.0,
+   "reuse_ratio": 0.4197631686402613,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 1,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 10.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.0,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 1,
+   "wall_s": 0.43874096870422363
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.9133668678084065,
+   "remote_frac": 0.07899003450261156,
+   "stall_frac": 0.007643097688981987,
+   "stalls_per_session_h": {
+    "1.0": 18.296875,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 27.515151680335155,
+   "migrations": {
+    "started": 2449,
+    "completed": 2342,
+    "cancelled": 92,
+    "base_delta": 1437,
+    "base_full": 1012,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2304,
+    "p50": 8.929144715191796,
+    "p90": 9.27294683616492,
+    "p99": 71.1116501654833,
+    "mean": 11.397077714412438
+   },
+   "no_local_after_move_s": {
+    "n": 2480,
+    "p50": 8.929144715191796,
+    "p90": 9.738136844656765,
+    "p99": 110.28290644871413,
+    "mean": 12.85252208155595
+   },
+   "moves_reaching_local": 0.9225806451612903,
+   "moves": 2480,
+   "bytes_per_session_h_gb": {
+    "patch": 1.5626971400047902,
+    "migration": 18.592137234123808,
+    "staging": 22.382997511957758
+   },
+   "peak_gbps": 50.564549992250534,
+   "mean_gbps": 6.0498249793545105,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 25.98481249025744,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 166.85712695083555,
+   "blocked_starts": 0,
+   "session_h": 128.0,
+   "reuse_ratio": 0.5867701102490812,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 1,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 10.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.0,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 1,
+   "wall_s": 0.5772488117218018
+  },
+  {
+   "method": "base",
+   "local_frac": 0.9247950477965278,
+   "remote_frac": 0.06748879351314988,
+   "stall_frac": 0.0077161586903223825,
+   "stalls_per_session_h": {
+    "1.0": 18.50000000000001,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 27.778171285160553,
+   "migrations": {
+    "started": 2481,
+    "completed": 2367,
+    "cancelled": 103,
+    "base_delta": 1069,
+    "base_full": 1412,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2348,
+    "p50": 8.905156236588482,
+    "p90": 9.074846029281616,
+    "p99": 68.23092325223661,
+    "mean": 11.12615632227483
+   },
+   "no_local_after_move_s": {
+    "n": 2495,
+    "p50": 8.905156236588482,
+    "p90": 9.074846029281616,
+    "p99": 73.60130768377712,
+    "mean": 11.234008748369344
+   },
+   "moves_reaching_local": 0.9370741482965932,
+   "moves": 2495,
+   "bytes_per_session_h_gb": {
+    "patch": 1.423869452691379,
+    "migration": 23.952448173604495
+   },
+   "peak_gbps": 40.17649127782386,
+   "mean_gbps": 3.609076284628722,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 22.995226841681628,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 168.89855906036271,
+   "blocked_starts": 0,
+   "session_h": 127.99999999999993,
+   "reuse_ratio": 0.43087464731962916,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 1,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 10.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.0,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 2,
+   "wall_s": 0.408527135848999
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.9247629847327663,
+   "remote_frac": 0.06752085657691127,
+   "stall_frac": 0.007716158690322385,
+   "stalls_per_session_h": {
+    "1.0": 18.50000000000001,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 27.778171285160553,
+   "migrations": {
+    "started": 2481,
+    "completed": 2367,
+    "cancelled": 103,
+    "base_delta": 1481,
+    "base_full": 1000,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2348,
+    "p50": 8.905156236588482,
+    "p90": 9.074846029281616,
+    "p99": 68.23092325223661,
+    "mean": 11.131191998944614
+   },
+   "no_local_after_move_s": {
+    "n": 2495,
+    "p50": 8.905156236588482,
+    "p90": 9.074846029281616,
+    "p99": 73.60130768377712,
+    "mean": 11.238770957706715
+   },
+   "moves_reaching_local": 0.9370741482965932,
+   "moves": 2495,
+   "bytes_per_session_h_gb": {
+    "patch": 1.4239502830013289,
+    "migration": 18.18667835470285,
+    "staging": 22.070172150845142
+   },
+   "peak_gbps": 50.07382513436024,
+   "mean_gbps": 5.927936112149228,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 26.94589841931984,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 168.94805767604018,
+   "blocked_starts": 0,
+   "session_h": 127.99999999999993,
+   "reuse_ratio": 0.5969367190648932,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 1,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 10.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.0,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 2,
+   "wall_s": 0.5516290664672852
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.9102663183273053,
+   "remote_frac": 0.08215252708424099,
+   "stall_frac": 0.0075811545884537455,
+   "stalls_per_session_h": {
+    "1.0": 18.156249999999996,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 27.29215651843345,
+   "migrations": {
+    "started": 2471,
+    "completed": 2326,
+    "cancelled": 122,
+    "base_delta": 1659,
+    "base_full": 812,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2294,
+    "p50": 8.929144715191796,
+    "p90": 9.543416641274234,
+    "p99": 117.57103772543087,
+    "mean": 13.264468396116303
+   },
+   "no_local_after_move_s": {
+    "n": 2488,
+    "p50": 8.905156236588482,
+    "p90": 10.059978812084864,
+    "p99": 114.304158151107,
+    "mean": 13.114443241656787
+   },
+   "moves_reaching_local": 0.9163987138263665,
+   "moves": 2488,
+   "bytes_per_session_h_gb": {
+    "patch": 1.4982722312697867,
+    "migration": 15.581439134422096,
+    "staging": 43.126162620299176
+   },
+   "peak_gbps": 60.161308004211364,
+   "mean_gbps": 8.562613189118744,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 28.142171069870212,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 167.56359488158364,
+   "blocked_starts": 0,
+   "session_h": 128.00000000000003,
+   "reuse_ratio": 0.6713881019830028,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 2,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 10.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.0,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 0,
+   "wall_s": 0.6686441898345947
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.9133567344308682,
+   "remote_frac": 0.07900016788014988,
+   "stall_frac": 0.0076430976889819875,
+   "stalls_per_session_h": {
+    "1.0": 18.296875,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 27.515151680335155,
+   "migrations": {
+    "started": 2449,
+    "completed": 2342,
+    "cancelled": 92,
+    "base_delta": 1616,
+    "base_full": 833,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2304,
+    "p50": 8.929144715191796,
+    "p90": 9.338496833733643,
+    "p99": 71.1116501654833,
+    "mean": 11.401753571954572
+   },
+   "no_local_after_move_s": {
+    "n": 2480,
+    "p50": 8.929144715191796,
+    "p90": 9.755913315499129,
+    "p99": 110.28290644871413,
+    "mean": 12.856625210880175
+   },
+   "moves_reaching_local": 0.9225806451612903,
+   "moves": 2480,
+   "bytes_per_session_h_gb": {
+    "patch": 1.5644367285742817,
+    "migration": 16.08698037487646,
+    "staging": 42.76605933019705
+   },
+   "peak_gbps": 70.15946087498705,
+   "mean_gbps": 8.59270775945214,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 28.060507957130646,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 166.97720099288648,
+   "blocked_starts": 0,
+   "session_h": 128.0,
+   "reuse_ratio": 0.6598611678236015,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 2,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 10.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.0,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 1,
+   "wall_s": 0.6955530643463135
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.9247478028464479,
+   "remote_frac": 0.06753603846322973,
+   "stall_frac": 0.0077161586903223885,
+   "stalls_per_session_h": {
+    "1.0": 18.50000000000001,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 27.778171285160553,
+   "migrations": {
+    "started": 2481,
+    "completed": 2367,
+    "cancelled": 103,
+    "base_delta": 1706,
+    "base_full": 775,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2348,
+    "p50": 8.905156236588482,
+    "p90": 9.074846029281616,
+    "p99": 68.23092325223661,
+    "mean": 11.134171476464015
+   },
+   "no_local_after_move_s": {
+    "n": 2495,
+    "p50": 8.905156236588482,
+    "p90": 9.196774369050218,
+    "p99": 73.60130768377712,
+    "mean": 11.241582111657188
+   },
+   "moves_reaching_local": 0.9370741482965932,
+   "moves": 2495,
+   "bytes_per_session_h_gb": {
+    "patch": 1.424567869766619,
+    "migration": 15.025681431894583,
+    "staging": 43.091301531285076
+   },
+   "peak_gbps": 60.16737149424354,
+   "mean_gbps": 8.468131674018982,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 28.498915240728564,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 169.01342983002897,
+   "blocked_starts": 0,
+   "session_h": 127.99999999999993,
+   "reuse_ratio": 0.6876259572752922,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 2,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 10.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.0,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 2,
+   "wall_s": 0.6735439300537109
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.9101382551632717,
+   "remote_frac": 0.08229366479084986,
+   "stall_frac": 0.0075680800458783806,
+   "stalls_per_session_h": {
+    "1.0": 18.124999999999996,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 27.245088165162123,
+   "migrations": {
+    "started": 2469,
+    "completed": 2323,
+    "cancelled": 123,
+    "base_delta": 1514,
+    "base_full": 955,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2293,
+    "p50": 8.929144715191796,
+    "p90": 9.73155557284008,
+    "p99": 117.57103772543087,
+    "mean": 13.301746431044435
+   },
+   "no_local_after_move_s": {
+    "n": 2488,
+    "p50": 8.929144715191796,
+    "p90": 10.409024990668058,
+    "p99": 116.08050347178596,
+    "mean": 13.148010157177753
+   },
+   "moves_reaching_local": 0.9163987138263665,
+   "moves": 2488,
+   "bytes_per_session_h_gb": {
+    "patch": 1.5009818450560595,
+    "staging": 75.28600461744603,
+    "migration": 17.45128204690531
+   },
+   "peak_gbps": 60.17682089511464,
+   "mean_gbps": 13.402775965782531,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 29.24786803556326,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 168.05639439183324,
+   "blocked_starts": 0,
+   "session_h": 128.00000000000003,
+   "reuse_ratio": 0.6132037262049412,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 4,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 10.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.0,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 0,
+   "wall_s": 0.8724150657653809
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.9132941883287867,
+   "remote_frac": 0.07906271398223128,
+   "stall_frac": 0.0076430976889819945,
+   "stalls_per_session_h": {
+    "1.0": 18.296875,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 27.515151680335155,
+   "migrations": {
+    "started": 2449,
+    "completed": 2342,
+    "cancelled": 92,
+    "base_delta": 1511,
+    "base_full": 938,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2304,
+    "p50": 8.929144715191796,
+    "p90": 9.514889882076204,
+    "p99": 71.1116501654833,
+    "mean": 11.414262882814393
+   },
+   "no_local_after_move_s": {
+    "n": 2480,
+    "p50": 8.929144715191796,
+    "p90": 9.925114500448217,
+    "p99": 110.28290644871413,
+    "mean": 12.868792974767416
+   },
+   "moves_reaching_local": 0.9225806451612903,
+   "moves": 2480,
+   "bytes_per_session_h_gb": {
+    "patch": 1.5663171378247793,
+    "migration": 17.463570088450894,
+    "staging": 74.2965630455195
+   },
+   "peak_gbps": 75.04109652228779,
+   "mean_gbps": 13.273095149766363,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 29.130731483601405,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 167.22395156601686,
+   "blocked_starts": 0,
+   "session_h": 128.0,
+   "reuse_ratio": 0.6169865251122907,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 4,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 10.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.0,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 1,
+   "wall_s": 0.8969619274139404
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.9246584807777581,
+   "remote_frac": 0.06762603717594483,
+   "stall_frac": 0.007715482046297055,
+   "stalls_per_session_h": {
+    "1.0": 18.50000000000001,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 27.77573536666938,
+   "migrations": {
+    "started": 2481,
+    "completed": 2367,
+    "cancelled": 103,
+    "base_delta": 1611,
+    "base_full": 870,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2348,
+    "p50": 8.929144715191796,
+    "p90": 9.331478816309755,
+    "p99": 68.23092325223661,
+    "mean": 11.15170112265323
+   },
+   "no_local_after_move_s": {
+    "n": 2495,
+    "p50": 8.905156236588482,
+    "p90": 9.464300450331393,
+    "p99": 73.60130768377712,
+    "mean": 11.258078949032852
+   },
+   "moves_reaching_local": 0.9370741482965932,
+   "moves": 2495,
+   "bytes_per_session_h_gb": {
+    "patch": 1.4271833956778257,
+    "migration": 16.21406656877982,
+    "staging": 75.464060366559
+   },
+   "peak_gbps": 60.373668653652665,
+   "mean_gbps": 13.241644135966725,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 29.380741739257328,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 169.2972513688152,
+   "blocked_starts": 0,
+   "session_h": 127.99999999999993,
+   "reuse_ratio": 0.6493349455864571,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 4,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 10.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.0,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 2,
+   "wall_s": 0.8980958461761475
+  },
+  {
+   "method": "base",
+   "local_frac": 0.8969565711657156,
+   "remote_frac": 0.09577654379855917,
+   "stall_frac": 0.007266885035725238,
+   "stalls_per_session_h": {
+    "1.0": 17.39843750000001,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 26.16078612861087,
+   "migrations": {
+    "started": 2339,
+    "completed": 2228,
+    "cancelled": 95,
+    "base_delta": 852,
+    "base_full": 1487,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2183,
+    "p50": 8.905156236588482,
+    "p90": 9.074846029281616,
+    "p99": 99.36838379379697,
+    "mean": 12.485437542293445
+   },
+   "no_local_after_move_s": {
+    "n": 2368,
+    "p50": 8.905156236588482,
+    "p90": 10.734118327882243,
+    "p99": 161.8188967454994,
+    "mean": 14.824690833027026
+   },
+   "moves_reaching_local": 0.9159628378378378,
+   "moves": 2368,
+   "bytes_per_session_h_gb": {
+    "patch": 1.3535168039851169,
+    "migration": 24.703160877790197
+   },
+   "peak_gbps": 50.0,
+   "mean_gbps": 3.705838603630258,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 24.089255124007277,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 159.91894780686076,
+   "blocked_starts": 0,
+   "session_h": 127.99999999999991,
+   "reuse_ratio": 0.364258230012826,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 1,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 10.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.5,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 0,
+   "wall_s": 0.4170398712158203
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.8969700163712561,
+   "remote_frac": 0.09576634559027333,
+   "stall_frac": 0.0072636380384706245,
+   "stalls_per_session_h": {
+    "1.0": 17.39062500000001,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 26.149096938494264,
+   "migrations": {
+    "started": 2339,
+    "completed": 2227,
+    "cancelled": 96,
+    "base_delta": 1267,
+    "base_full": 1072,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2183,
+    "p50": 8.905156236588482,
+    "p90": 9.074846029281616,
+    "p99": 99.36838379379697,
+    "mean": 12.473429626233676
+   },
+   "no_local_after_move_s": {
+    "n": 2368,
+    "p50": 8.905156236588482,
+    "p90": 10.481317313367072,
+    "p99": 161.8188967454994,
+    "mean": 14.817645300185362
+   },
+   "moves_reaching_local": 0.9159628378378378,
+   "moves": 2368,
+   "bytes_per_session_h_gb": {
+    "patch": 1.3506403453308948,
+    "migration": 18.927008900245273,
+    "staging": 23.5853193737218
+   },
+   "peak_gbps": 50.316532999825014,
+   "mean_gbps": 6.23828887030011,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 27.245530396682327,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 159.56720433163431,
+   "blocked_starts": 0,
+   "session_h": 127.99999999999991,
+   "reuse_ratio": 0.5416844805472424,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 1,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 10.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.5,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 0,
+   "wall_s": 0.5355749130249023
+  },
+  {
+   "method": "base",
+   "local_frac": 0.91306248489844,
+   "remote_frac": 0.07922425773696187,
+   "stall_frac": 0.0077132573645981,
+   "stalls_per_session_h": {
+    "1.0": 18.460937499999996,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 27.767726512553118,
+   "migrations": {
+    "started": 2490,
+    "completed": 2362,
+    "cancelled": 110,
+    "base_delta": 900,
+    "base_full": 1590,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2323,
+    "p50": 8.933081313051844,
+    "p90": 9.074846029281616,
+    "p99": 66.735369870652,
+    "mean": 11.283898726452138
+   },
+   "no_local_after_move_s": {
+    "n": 2507,
+    "p50": 8.929144715191796,
+    "p90": 9.260768993105557,
+    "p99": 103.44273693159266,
+    "mean": 12.522972296687023
+   },
+   "moves_reaching_local": 0.9206222576785001,
+   "moves": 2507,
+   "bytes_per_session_h_gb": {
+    "patch": 1.5959479043556941,
+    "migration": 26.628768696179595
+   },
+   "peak_gbps": 40.363211697687284,
+   "mean_gbps": 4.014181916520589,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 23.505205688223622,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 169.44066563154215,
+   "blocked_starts": 0,
+   "session_h": 128.00000000000003,
+   "reuse_ratio": 0.3614457831325301,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 1,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 10.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.5,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 1,
+   "wall_s": 0.48680686950683594
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.9129683637054922,
+   "remote_frac": 0.07931837892990976,
+   "stall_frac": 0.007713257364598099,
+   "stalls_per_session_h": {
+    "1.0": 18.460937499999996,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 27.767726512553118,
+   "migrations": {
+    "started": 2490,
+    "completed": 2362,
+    "cancelled": 110,
+    "base_delta": 1395,
+    "base_full": 1095,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2322,
+    "p50": 8.933081313051844,
+    "p90": 9.074846029281616,
+    "p99": 66.735369870652,
+    "mean": 11.292083145824723
+   },
+   "no_local_after_move_s": {
+    "n": 2506,
+    "p50": 8.929144715191796,
+    "p90": 9.463837476552726,
+    "p99": 103.44273693159266,
+    "mean": 12.53179468258384
+   },
+   "moves_reaching_local": 0.9205905826017557,
+   "moves": 2506,
+   "bytes_per_session_h_gb": {
+    "patch": 1.5944407910071794,
+    "staging": 24.833280814183286,
+    "migration": 19.84206536611921
+   },
+   "peak_gbps": 50.26493082217798,
+   "mean_gbps": 6.58059192480849,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 27.810781325728964,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 169.23666189584978,
+   "blocked_starts": 0,
+   "session_h": 128.00000000000003,
+   "reuse_ratio": 0.5602409638554217,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 1,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 10.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.5,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 1,
+   "wall_s": 0.6156570911407471
+  },
+  {
+   "method": "base",
+   "local_frac": 0.9300263888292394,
+   "remote_frac": 0.06232264226597862,
+   "stall_frac": 0.00765096890478209,
+   "stalls_per_session_h": {
+    "1.0": 18.343749999999993,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 27.543488057215452,
+   "migrations": {
+    "started": 2472,
+    "completed": 2347,
+    "cancelled": 103,
+    "base_delta": 858,
+    "base_full": 1614,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2323,
+    "p50": 8.905156236587572,
+    "p90": 9.074846029281616,
+    "p99": 58.483879223095755,
+    "mean": 10.52828126591392
+   },
+   "no_local_after_move_s": {
+    "n": 2464,
+    "p50": 8.892599438697289,
+    "p90": 9.074846029281616,
+    "p99": 74.04843244687345,
+    "mean": 10.905293964983688
+   },
+   "moves_reaching_local": 0.9391233766233766,
+   "moves": 2464,
+   "bytes_per_session_h_gb": {
+    "patch": 1.3790120641123675,
+    "migration": 26.546722919415846
+   },
+   "peak_gbps": 50.064097932298914,
+   "mean_gbps": 3.9716600865462457,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 24.704799058518113,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 167.3415610793347,
+   "blocked_starts": 0,
+   "session_h": 128.00000000000006,
+   "reuse_ratio": 0.3470873786407767,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 1,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 10.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.5,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 2,
+   "wall_s": 0.4053637981414795
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.9300075789222602,
+   "remote_frac": 0.0623414521729578,
+   "stall_frac": 0.007650968904782093,
+   "stalls_per_session_h": {
+    "1.0": 18.343749999999993,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 27.543488057215452,
+   "migrations": {
+    "started": 2472,
+    "completed": 2347,
+    "cancelled": 103,
+    "base_delta": 1317,
+    "base_full": 1155,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2322,
+    "p50": 8.905156236587572,
+    "p90": 9.074846029281616,
+    "p99": 57.34101517190902,
+    "mean": 10.532044732995194
+   },
+   "no_local_after_move_s": {
+    "n": 2464,
+    "p50": 8.892599438697289,
+    "p90": 9.074846029281616,
+    "p99": 74.04843244687345,
+    "mean": 10.907654017295565
+   },
+   "moves_reaching_local": 0.9387175324675324,
+   "moves": 2464,
+   "bytes_per_session_h_gb": {
+    "patch": 1.3797639682744836,
+    "staging": 24.558598199177464,
+    "migration": 20.352768161193943
+   },
+   "peak_gbps": 60.064097932298914,
+   "mean_gbps": 6.583627424518499,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 27.610285219541723,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 167.40986706438443,
+   "blocked_starts": 0,
+   "session_h": 128.00000000000006,
+   "reuse_ratio": 0.5327669902912622,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 1,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 10.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.5,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 2,
+   "wall_s": 0.5371270179748535
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.8969829092986894,
+   "remote_frac": 0.09575345266283995,
+   "stall_frac": 0.007263638038470625,
+   "stalls_per_session_h": {
+    "1.0": 17.39062500000001,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 26.149096938494264,
+   "migrations": {
+    "started": 2339,
+    "completed": 2227,
+    "cancelled": 96,
+    "base_delta": 1558,
+    "base_full": 781,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2183,
+    "p50": 8.905156236588482,
+    "p90": 9.074846029281616,
+    "p99": 99.36838379379697,
+    "mean": 12.47070811411214
+   },
+   "no_local_after_move_s": {
+    "n": 2368,
+    "p50": 8.905156236588482,
+    "p90": 10.35821033464299,
+    "p99": 161.8188967454994,
+    "mean": 14.81513640619832
+   },
+   "moves_reaching_local": 0.9159628378378378,
+   "moves": 2368,
+   "bytes_per_session_h_gb": {
+    "patch": 1.3503480134759303,
+    "staging": 42.850719823715856,
+    "migration": 14.93249542506771
+   },
+   "peak_gbps": 70.0,
+   "mean_gbps": 8.410106775076889,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 28.424572501256606,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 159.52333421141194,
+   "blocked_starts": 0,
+   "session_h": 127.99999999999991,
+   "reuse_ratio": 0.6660966224882429,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 2,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 10.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.5,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 0,
+   "wall_s": 0.6363990306854248
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.9129457087227286,
+   "remote_frac": 0.07934103391267329,
+   "stall_frac": 0.0077132573645981,
+   "stalls_per_session_h": {
+    "1.0": 18.460937499999996,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 27.767726512553118,
+   "migrations": {
+    "started": 2490,
+    "completed": 2362,
+    "cancelled": 110,
+    "base_delta": 1703,
+    "base_full": 787,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2322,
+    "p50": 8.933081313051844,
+    "p90": 9.074846029281616,
+    "p99": 66.735369870652,
+    "mean": 11.298835900828408
+   },
+   "no_local_after_move_s": {
+    "n": 2506,
+    "p50": 8.929144715191796,
+    "p90": 9.562457533329507,
+    "p99": 103.44273693159266,
+    "mean": 12.537751760117391
+   },
+   "moves_reaching_local": 0.9205905826017557,
+   "moves": 2506,
+   "bytes_per_session_h_gb": {
+    "patch": 1.595071473907112,
+    "staging": 46.163630550489714,
+    "migration": 15.560110397720374
+   },
+   "peak_gbps": 60.20703634451413,
+   "mean_gbps": 9.00534221114555,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 28.716489319450826,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 169.38112121903268,
+   "blocked_starts": 0,
+   "session_h": 128.00000000000003,
+   "reuse_ratio": 0.6839357429718875,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 2,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 10.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.5,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 1,
+   "wall_s": 0.7294352054595947
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.929959203283101,
+   "remote_frac": 0.06238982781211693,
+   "stall_frac": 0.00765096890478209,
+   "stalls_per_session_h": {
+    "1.0": 18.343749999999993,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 27.543488057215452,
+   "migrations": {
+    "started": 2472,
+    "completed": 2347,
+    "cancelled": 103,
+    "base_delta": 1650,
+    "base_full": 822,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2323,
+    "p50": 8.905156236588482,
+    "p90": 9.074846029281616,
+    "p99": 57.34101517190902,
+    "mean": 10.540760851513516
+   },
+   "no_local_after_move_s": {
+    "n": 2464,
+    "p50": 8.892599438697289,
+    "p90": 9.074846029281616,
+    "p99": 74.04843244687345,
+    "mean": 10.917200840112422
+   },
+   "moves_reaching_local": 0.9391233766233766,
+   "moves": 2464,
+   "bytes_per_session_h_gb": {
+    "patch": 1.3810901429667908,
+    "migration": 15.774230221448056,
+    "staging": 46.147293673496485
+   },
+   "peak_gbps": 60.26168487594194,
+   "mean_gbps": 9.003038440947364,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 28.72725015218029,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 167.54181783657336,
+   "blocked_starts": 0,
+   "session_h": 128.00000000000006,
+   "reuse_ratio": 0.6674757281553398,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 2,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 10.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.5,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 2,
+   "wall_s": 0.6448817253112793
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.8968772389668592,
+   "remote_frac": 0.09586054002153606,
+   "stall_frac": 0.007262221011604718,
+   "stalls_per_session_h": {
+    "1.0": 17.39062500000001,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 26.143995641776975,
+   "migrations": {
+    "started": 2339,
+    "completed": 2227,
+    "cancelled": 96,
+    "base_delta": 1435,
+    "base_full": 904,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2181,
+    "p50": 8.929144715191796,
+    "p90": 9.494355806094063,
+    "p99": 100.13989032884092,
+    "mean": 12.484709664274463
+   },
+   "no_local_after_move_s": {
+    "n": 2368,
+    "p50": 8.929144715191796,
+    "p90": 10.644487466390274,
+    "p99": 161.8188967454994,
+    "mean": 14.835526304938845
+   },
+   "moves_reaching_local": 0.9151182432432432,
+   "moves": 2368,
+   "bytes_per_session_h_gb": {
+    "patch": 1.3532383821007885,
+    "migration": 16.507690522685557,
+    "staging": 70.80624764751599
+   },
+   "peak_gbps": 70.11021522985472,
+   "mean_gbps": 12.610442887438618,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 29.246212229883355,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 159.88284148292124,
+   "blocked_starts": 0,
+   "session_h": 127.99999999999991,
+   "reuse_ratio": 0.6135100470286448,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 4,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 10.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.5,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 0,
+   "wall_s": 0.8274290561676025
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.9128424194590448,
+   "remote_frac": 0.07944432317635715,
+   "stall_frac": 0.007713257364598097,
+   "stalls_per_session_h": {
+    "1.0": 18.460937499999996,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 27.767726512553118,
+   "migrations": {
+    "started": 2491,
+    "completed": 2363,
+    "cancelled": 110,
+    "base_delta": 1573,
+    "base_full": 918,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2321,
+    "p50": 8.933081313051844,
+    "p90": 9.458458385472113,
+    "p99": 66.735369870652,
+    "mean": 11.322451674636909
+   },
+   "no_local_after_move_s": {
+    "n": 2506,
+    "p50": 8.933081313051844,
+    "p90": 9.837917773907975,
+    "p99": 103.44273693159266,
+    "mean": 12.55928867942465
+   },
+   "moves_reaching_local": 0.9201915403032721,
+   "moves": 2506,
+   "bytes_per_session_h_gb": {
+    "patch": 1.600548412569309,
+    "staging": 74.41658024816722,
+    "migration": 17.296215934070048
+   },
+   "peak_gbps": 70.06409793229892,
+   "mean_gbps": 13.271231231261433,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 29.480080052266853,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 169.93479949723584,
+   "blocked_starts": 0,
+   "session_h": 128.00000000000003,
+   "reuse_ratio": 0.6314733038940185,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 4,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 10.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.5,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 1,
+   "wall_s": 0.876906156539917
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.9298861798534326,
+   "remote_frac": 0.06246615620413248,
+   "stall_frac": 0.007647663942434921,
+   "stalls_per_session_h": {
+    "1.0": 18.335937499999993,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 27.531590192765616,
+   "migrations": {
+    "started": 2472,
+    "completed": 2346,
+    "cancelled": 104,
+    "base_delta": 1538,
+    "base_full": 934,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2323,
+    "p50": 8.905156236588482,
+    "p90": 9.337304776861856,
+    "p99": 57.34101517190902,
+    "mean": 10.555246084570433
+   },
+   "no_local_after_move_s": {
+    "n": 2464,
+    "p50": 8.905156236587572,
+    "p90": 9.359378265779014,
+    "p99": 74.04843244687345,
+    "mean": 10.92991127056481
+   },
+   "moves_reaching_local": 0.9391233766233766,
+   "moves": 2464,
+   "bytes_per_session_h_gb": {
+    "patch": 1.3836728546804349,
+    "migration": 17.266770218340465,
+    "staging": 73.89695255477966
+   },
+   "peak_gbps": 70.01207764041904,
+   "mean_gbps": 13.162296267065033,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 29.448121148852735,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 167.86844432461734,
+   "blocked_starts": 0,
+   "session_h": 128.00000000000006,
+   "reuse_ratio": 0.622168284789644,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 4,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 10.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.5,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 2,
+   "wall_s": 0.7880780696868896
+  },
+  {
+   "method": "base",
+   "local_frac": 0.8945043686771311,
+   "remote_frac": 0.0977967627395821,
+   "stall_frac": 0.007698868583286857,
+   "stalls_per_session_h": {
+    "1.0": 18.4140625,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 27.715926899832674,
+   "migrations": {
+    "started": 2473,
+    "completed": 2358,
+    "cancelled": 98,
+    "base_delta": 756,
+    "base_full": 1717,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2316,
+    "p50": 8.933081313051844,
+    "p90": 9.40443011094203,
+    "p99": 110.43188565078435,
+    "mean": 13.018700300120647
+   },
+   "no_local_after_move_s": {
+    "n": 2511,
+    "p50": 8.929144715191796,
+    "p90": 11.464334487961196,
+    "p99": 157.35096362599143,
+    "mean": 14.739598722312351
+   },
+   "moves_reaching_local": 0.9199522102747909,
+   "moves": 2511,
+   "bytes_per_session_h_gb": {
+    "patch": 1.6911810944822991,
+    "migration": 28.437173750228535
+   },
+   "peak_gbps": 50.06409793229891,
+   "mean_gbps": 4.284921577914402,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 24.03395300662031,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 169.49359334864198,
+   "blocked_starts": 0,
+   "session_h": 128.0,
+   "reuse_ratio": 0.305701577031945,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 1,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 10.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.8,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 0,
+   "wall_s": 0.4622828960418701
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.8945789031404667,
+   "remote_frac": 0.09772218499946796,
+   "stall_frac": 0.0076989118600653186,
+   "stalls_per_session_h": {
+    "1.0": 18.4140625,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 27.716082696235127,
+   "migrations": {
+    "started": 2475,
+    "completed": 2358,
+    "cancelled": 100,
+    "base_delta": 1289,
+    "base_full": 1186,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2316,
+    "p50": 8.933081313051844,
+    "p90": 9.481090688797849,
+    "p99": 107.13786795106353,
+    "mean": 12.961758324065515
+   },
+   "no_local_after_move_s": {
+    "n": 2512,
+    "p50": 8.933081313051844,
+    "p90": 11.930866745740786,
+    "p99": 157.35096362599143,
+    "mean": 14.719657626267397
+   },
+   "moves_reaching_local": 0.9195859872611465,
+   "moves": 2512,
+   "bytes_per_session_h_gb": {
+    "patch": 1.6906851616009617,
+    "migration": 21.33719406652792,
+    "staging": 26.438218767331115
+   },
+   "peak_gbps": 50.596280348421445,
+   "mean_gbps": 7.03517838157656,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 27.690241000183715,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 169.4084067958192,
+   "blocked_starts": 0,
+   "session_h": 128.0,
+   "reuse_ratio": 0.5208080808080808,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 1,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 10.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.8,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 0,
+   "wall_s": 0.5882742404937744
+  },
+  {
+   "method": "base",
+   "local_frac": 0.8985593484207476,
+   "remote_frac": 0.09409417541107319,
+   "stall_frac": 0.0073464761681792876,
+   "stalls_per_session_h": {
+    "1.0": 17.585937499999993,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 26.447314205445394,
+   "migrations": {
+    "started": 2348,
+    "completed": 2251,
+    "cancelled": 79,
+    "base_delta": 725,
+    "base_full": 1623,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2217,
+    "p50": 8.929144715191796,
+    "p90": 9.22281263811783,
+    "p99": 107.35526558348101,
+    "mean": 13.10462509053699
+   },
+   "no_local_after_move_s": {
+    "n": 2373,
+    "p50": 8.929144715191796,
+    "p90": 10.717901856909975,
+    "p99": 212.84745930672307,
+    "mean": 15.452717708639351
+   },
+   "moves_reaching_local": 0.9279393173198482,
+   "moves": 2373,
+   "bytes_per_session_h_gb": {
+    "patch": 1.430697426368535,
+    "migration": 26.72007629898854
+   },
+   "peak_gbps": 50.05202029187987,
+   "mean_gbps": 4.003665596495216,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 24.06508131903691,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 160.46977479324892,
+   "blocked_starts": 0,
+   "session_h": 128.00000000000006,
+   "reuse_ratio": 0.30877342419080067,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 1,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 10.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.8,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 1,
+   "wall_s": 0.39612793922424316
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.8985087071862776,
+   "remote_frac": 0.0941448166455431,
+   "stall_frac": 0.00734647616817928,
+   "stalls_per_session_h": {
+    "1.0": 17.585937499999993,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 26.447314205445394,
+   "migrations": {
+    "started": 2347,
+    "completed": 2251,
+    "cancelled": 78,
+    "base_delta": 1210,
+    "base_full": 1137,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2217,
+    "p50": 8.929144715191796,
+    "p90": 9.263934416861957,
+    "p99": 111.59772880251785,
+    "mean": 13.111413894421975
+   },
+   "no_local_after_move_s": {
+    "n": 2373,
+    "p50": 8.929144715191796,
+    "p90": 10.846683411008598,
+    "p99": 212.84745930672307,
+    "mean": 15.459300563607982
+   },
+   "moves_reaching_local": 0.9279393173198482,
+   "moves": 2373,
+   "bytes_per_session_h_gb": {
+    "patch": 1.4301420406288674,
+    "staging": 24.846316925187065,
+    "migration": 19.978008199076793
+   },
+   "peak_gbps": 60.119473085180026,
+   "mean_gbps": 6.578413107895836,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 27.912135057631826,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 160.4055618453071,
+   "blocked_starts": 0,
+   "session_h": 128.00000000000006,
+   "reuse_ratio": 0.5155517682147422,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 1,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 10.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.8,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 1,
+   "wall_s": 0.5126142501831055
+  },
+  {
+   "method": "base",
+   "local_frac": 0.9185861374641843,
+   "remote_frac": 0.07372924797196721,
+   "stall_frac": 0.0076846145638485115,
+   "stalls_per_session_h": {
+    "1.0": 18.421874999999993,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 27.664612429854568,
+   "migrations": {
+    "started": 2455,
+    "completed": 2359,
+    "cancelled": 83,
+    "base_delta": 804,
+    "base_full": 1651,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2332,
+    "p50": 8.905156236588255,
+    "p90": 9.074846029281616,
+    "p99": 74.87636197815391,
+    "mean": 11.564845254332774
+   },
+   "no_local_after_move_s": {
+    "n": 2472,
+    "p50": 8.892599438697289,
+    "p90": 9.438072230581383,
+    "p99": 88.50151124129297,
+    "mean": 12.074696482155328
+   },
+   "moves_reaching_local": 0.9393203883495146,
+   "moves": 2472,
+   "bytes_per_session_h_gb": {
+    "patch": 1.3857988789507252,
+    "migration": 27.41180655136623
+   },
+   "peak_gbps": 40.18539565510665,
+   "mean_gbps": 4.095659438978424,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 25.26461404736045,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 167.30398480642904,
+   "blocked_starts": 0,
+   "session_h": 128.00000000000006,
+   "reuse_ratio": 0.3274949083503055,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 1,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 10.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.8,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 2,
+   "wall_s": 0.4041769504547119
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.9185773137625249,
+   "remote_frac": 0.07373807167362657,
+   "stall_frac": 0.00768461456384851,
+   "stalls_per_session_h": {
+    "1.0": 18.421874999999993,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 27.664612429854568,
+   "migrations": {
+    "started": 2455,
+    "completed": 2359,
+    "cancelled": 83,
+    "base_delta": 1335,
+    "base_full": 1120,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2332,
+    "p50": 8.905156236588482,
+    "p90": 9.110636374828118,
+    "p99": 74.87636197815391,
+    "mean": 11.56658880567268
+   },
+   "no_local_after_move_s": {
+    "n": 2472,
+    "p50": 8.905156236587572,
+    "p90": 9.506781280585528,
+    "p99": 88.50151124129297,
+    "mean": 12.076347927099883
+   },
+   "moves_reaching_local": 0.9393203883495146,
+   "moves": 2472,
+   "bytes_per_session_h_gb": {
+    "patch": 1.385894891811807,
+    "staging": 26.115243806957817,
+    "migration": 20.00688552863179
+   },
+   "peak_gbps": 50.21148116686691,
+   "mean_gbps": 6.756696779008177,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 28.13986233674032,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 167.33549339454086,
+   "blocked_starts": 0,
+   "session_h": 128.00000000000006,
+   "reuse_ratio": 0.5437881873727087,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 1,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 10.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.8,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 2,
+   "wall_s": 0.5289220809936523
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.8945865917829894,
+   "remote_frac": 0.0977144963569453,
+   "stall_frac": 0.007698911860065325,
+   "stalls_per_session_h": {
+    "1.0": 18.4140625,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 27.716082696235127,
+   "migrations": {
+    "started": 2475,
+    "completed": 2358,
+    "cancelled": 100,
+    "base_delta": 1646,
+    "base_full": 829,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2316,
+    "p50": 8.933081313051844,
+    "p90": 9.531947384245541,
+    "p99": 107.13786795106353,
+    "mean": 12.960228563066211
+   },
+   "no_local_after_move_s": {
+    "n": 2512,
+    "p50": 8.933081313051844,
+    "p90": 11.464334487961196,
+    "p99": 157.35096362599143,
+    "mean": 14.718082080848495
+   },
+   "moves_reaching_local": 0.9195859872611465,
+   "moves": 2512,
+   "bytes_per_session_h_gb": {
+    "patch": 1.6895727894474841,
+    "staging": 46.406153621816316,
+    "migration": 16.439058955199872
+   },
+   "peak_gbps": 60.27152323406608,
+   "mean_gbps": 9.178280585452583,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 28.53339809962258,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 169.36516947976742,
+   "blocked_starts": 0,
+   "session_h": 128.0,
+   "reuse_ratio": 0.665050505050505,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 2,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 10.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.8,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 0,
+   "wall_s": 0.6895632743835449
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.8985033305829057,
+   "remote_frac": 0.094150193248915,
+   "stall_frac": 0.007346476168179278,
+   "stalls_per_session_h": {
+    "1.0": 17.585937499999993,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 26.447314205445394,
+   "migrations": {
+    "started": 2347,
+    "completed": 2251,
+    "cancelled": 78,
+    "base_delta": 1553,
+    "base_full": 794,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2217,
+    "p50": 8.929144715191796,
+    "p90": 9.220656154115204,
+    "p99": 111.59772880251785,
+    "mean": 13.106363985977328
+   },
+   "no_local_after_move_s": {
+    "n": 2373,
+    "p50": 8.929144715191796,
+    "p90": 10.846683411008598,
+    "p99": 212.84745930672307,
+    "mean": 15.454891728924244
+   },
+   "moves_reaching_local": 0.9279393173198482,
+   "moves": 2373,
+   "bytes_per_session_h_gb": {
+    "patch": 1.4288748239803137,
+    "staging": 44.37057808257905,
+    "migration": 15.236202246206611
+   },
+   "peak_gbps": 60.25905663639401,
+   "mean_gbps": 8.680626510615586,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 28.593161645664686,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 160.22278573820387,
+   "blocked_starts": 0,
+   "session_h": 128.00000000000006,
+   "reuse_ratio": 0.6616957818491691,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 2,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 10.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.8,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 1,
+   "wall_s": 0.6046857833862305
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.9185617891121279,
+   "remote_frac": 0.07375359632402356,
+   "stall_frac": 0.00768461456384851,
+   "stalls_per_session_h": {
+    "1.0": 18.421874999999993,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 27.664612429854568,
+   "migrations": {
+    "started": 2455,
+    "completed": 2359,
+    "cancelled": 83,
+    "base_delta": 1706,
+    "base_full": 749,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2332,
+    "p50": 8.905156236588482,
+    "p90": 9.181481466212972,
+    "p99": 74.87636197815391,
+    "mean": 11.569656455288003
+   },
+   "no_local_after_move_s": {
+    "n": 2472,
+    "p50": 8.905156236587572,
+    "p90": 9.603195254365346,
+    "p99": 88.50151124129297,
+    "mean": 12.078704514608201
+   },
+   "moves_reaching_local": 0.9393203883495146,
+   "moves": 2472,
+   "bytes_per_session_h_gb": {
+    "patch": 1.3866580827896455,
+    "staging": 47.58631832537845,
+    "migration": 14.79936988596982
+   },
+   "peak_gbps": 65.18730453767694,
+   "mean_gbps": 9.069844806277354,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 28.901189977592963,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 167.39163887383197,
+   "blocked_starts": 0,
+   "session_h": 128.00000000000006,
+   "reuse_ratio": 0.694908350305499,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 2,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 10.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.8,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 2,
+   "wall_s": 0.6373038291931152
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.8944402889675486,
+   "remote_frac": 0.09786402324185312,
+   "stall_frac": 0.007695687790598291,
+   "stalls_per_session_h": {
+    "1.0": 18.40625,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 27.704476046153815,
+   "migrations": {
+    "started": 2475,
+    "completed": 2357,
+    "cancelled": 101,
+    "base_delta": 1517,
+    "base_full": 958,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2315,
+    "p50": 8.933081313051844,
+    "p90": 9.656566372592351,
+    "p99": 107.13786795106353,
+    "mean": 12.991295507751511
+   },
+   "no_local_after_move_s": {
+    "n": 2512,
+    "p50": 8.933081313051844,
+    "p90": 12.112641515524047,
+    "p99": 157.35096362599143,
+    "mean": 14.745435191857167
+   },
+   "moves_reaching_local": 0.919187898089172,
+   "moves": 2512,
+   "bytes_per_session_h_gb": {
+    "patch": 1.6943783803940482,
+    "staging": 75.6608015186402,
+    "migration": 18.096565141433075
+   },
+   "peak_gbps": 80.05202029187988,
+   "mean_gbps": 13.575359294644201,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 29.249873770785747,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 169.87852676350417,
+   "blocked_starts": 0,
+   "session_h": 128.0,
+   "reuse_ratio": 0.6129292929292929,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 4,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 10.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.8,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 0,
+   "wall_s": 0.8765308856964111
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.8983101559451678,
+   "remote_frac": 0.09434336788665293,
+   "stall_frac": 0.007346476168179283,
+   "stalls_per_session_h": {
+    "1.0": 17.585937499999993,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 26.447314205445394,
+   "migrations": {
+    "started": 2347,
+    "completed": 2251,
+    "cancelled": 78,
+    "base_delta": 1457,
+    "base_full": 890,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2217,
+    "p50": 8.929144715191796,
+    "p90": 9.514131248026388,
+    "p99": 111.5975124554634,
+    "mean": 13.147369671959941
+   },
+   "no_local_after_move_s": {
+    "n": 2373,
+    "p50": 8.929144715191796,
+    "p90": 11.268690501844048,
+    "p99": 212.84745930672307,
+    "mean": 15.493201809906337
+   },
+   "moves_reaching_local": 0.9279393173198482,
+   "moves": 2373,
+   "bytes_per_session_h_gb": {
+    "patch": 1.4342754009390677,
+    "staging": 70.79346805970815,
+    "migration": 16.501204191249084
+   },
+   "peak_gbps": 70.05437073023757,
+   "mean_gbps": 12.619228110491907,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 29.282361083245387,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 160.76920361514482,
+   "blocked_starts": 0,
+   "session_h": 128.00000000000006,
+   "reuse_ratio": 0.6207925010651896,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 4,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 10.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.8,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 1,
+   "wall_s": 0.7763330936431885
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.9184492960966614,
+   "remote_frac": 0.07386611264444227,
+   "stall_frac": 0.007684591258896292,
+   "stalls_per_session_h": {
+    "1.0": 18.421874999999993,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 27.664528532026612,
+   "migrations": {
+    "started": 2455,
+    "completed": 2359,
+    "cancelled": 83,
+    "base_delta": 1561,
+    "base_full": 894,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2332,
+    "p50": 8.905156236588482,
+    "p90": 9.534314054091737,
+    "p99": 74.87636197815391,
+    "mean": 11.59188492077984
+   },
+   "no_local_after_move_s": {
+    "n": 2472,
+    "p50": 8.905156236588482,
+    "p90": 10.012378312331748,
+    "p99": 88.50151124129297,
+    "mean": 12.099653492542988
+   },
+   "moves_reaching_local": 0.9393203883495146,
+   "moves": 2472,
+   "bytes_per_session_h_gb": {
+    "patch": 1.3894988763483789,
+    "staging": 75.27756583413476,
+    "migration": 16.732281890033946
+   },
+   "peak_gbps": 79.96800505131895,
+   "mean_gbps": 13.28346262762913,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 29.541118546604636,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 167.73591656979121,
+   "blocked_starts": 0,
+   "session_h": 128.00000000000006,
+   "reuse_ratio": 0.6358452138492872,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 4,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 10.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 0.8,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 2,
+   "wall_s": 0.8165700435638428
+  },
+  {
+   "method": "base",
+   "local_frac": 0.8790691935456112,
+   "remote_frac": 0.11378586152597474,
+   "stall_frac": 0.007144944928414068,
+   "stalls_per_session_h": {
+    "1.0": 17.117187500000004,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 25.72180174229066,
+   "migrations": {
+    "started": 2328,
+    "completed": 2193,
+    "cancelled": 112,
+    "base_delta": 662,
+    "base_full": 1666,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2138,
+    "p50": 8.905156236588482,
+    "p90": 16.88882269738042,
+    "p99": 152.24998239469846,
+    "mean": 15.03721145953406
+   },
+   "no_local_after_move_s": {
+    "n": 2376,
+    "p50": 8.905156236588482,
+    "p90": 28.467411899805484,
+    "p99": 189.5489211921058,
+    "mean": 17.58560303970734
+   },
+   "moves_reaching_local": 0.8922558922558923,
+   "moves": 2376,
+   "bytes_per_session_h_gb": {
+    "patch": 1.3950897189353377,
+    "migration": 27.094337525033012
+   },
+   "peak_gbps": 40.24960562329674,
+   "mean_gbps": 4.051829652475494,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 23.31538570367676,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 159.5005969968948,
+   "blocked_starts": 0,
+   "session_h": 127.99999999999997,
+   "reuse_ratio": 0.28436426116838487,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 1,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 10.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 1.0,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 0,
+   "wall_s": 0.42316198348999023
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.8789033079014612,
+   "remote_frac": 0.1139484698639835,
+   "stall_frac": 0.007148222234555235,
+   "stalls_per_session_h": {
+    "1.0": 17.125000000000004,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 25.733600044398862,
+   "migrations": {
+    "started": 2328,
+    "completed": 2194,
+    "cancelled": 111,
+    "base_delta": 1248,
+    "base_full": 1080,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2139,
+    "p50": 8.905156236588482,
+    "p90": 16.88882269738042,
+    "p99": 152.24998239469846,
+    "mean": 15.009887442072484
+   },
+   "no_local_after_move_s": {
+    "n": 2376,
+    "p50": 8.905156236588482,
+    "p90": 28.44806222621264,
+    "p99": 189.5489211921058,
+    "mean": 17.52398723721666
+   },
+   "moves_reaching_local": 0.8926767676767676,
+   "moves": 2376,
+   "bytes_per_session_h_gb": {
+    "patch": 1.387973009942049,
+    "migration": 19.097955466426892,
+    "staging": 26.168381281305983
+   },
+   "peak_gbps": 50.0,
+   "mean_gbps": 6.635279609980425,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 28.105849862144247,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 158.80122296308363,
+   "blocked_starts": 0,
+   "session_h": 127.99999999999997,
+   "reuse_ratio": 0.5360824742268041,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 1,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 10.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 1.0,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 0,
+   "wall_s": 0.5285241603851318
+  },
+  {
+   "method": "base",
+   "local_frac": 0.8931650801450083,
+   "remote_frac": 0.09934536092879137,
+   "stall_frac": 0.007489558926200411,
+   "stalls_per_session_h": {
+    "1.0": 17.929687500000004,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 26.962412134321443,
+   "migrations": {
+    "started": 2393,
+    "completed": 2297,
+    "cancelled": 82,
+    "base_delta": 803,
+    "base_full": 1590,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2270,
+    "p50": 8.933081313052298,
+    "p90": 12.118573174532685,
+    "p99": 117.94813135699314,
+    "mean": 13.923397278768581
+   },
+   "no_local_after_move_s": {
+    "n": 2463,
+    "p50": 8.933081313052298,
+    "p90": 21.3904363687534,
+    "p99": 167.08111879586613,
+    "mean": 16.073247258976412
+   },
+   "moves_reaching_local": 0.9196102314250914,
+   "moves": 2463,
+   "bytes_per_session_h_gb": {
+    "patch": 1.5021131626735358,
+    "migration": 26.516828780851565
+   },
+   "peak_gbps": 40.37440130415934,
+   "mean_gbps": 3.984916187523569,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 23.742601895060773,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 163.66035925528675,
+   "blocked_starts": 0,
+   "session_h": 127.99999999999997,
+   "reuse_ratio": 0.3355620559966569,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 1,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 10.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 1.0,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 1,
+   "wall_s": 0.4341897964477539
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.893037497311151,
+   "remote_frac": 0.0994696664565074,
+   "stall_frac": 0.007492836232341576,
+   "stalls_per_session_h": {
+    "1.0": 17.937500000000004,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 26.974210436429647,
+   "migrations": {
+    "started": 2394,
+    "completed": 2298,
+    "cancelled": 82,
+    "base_delta": 1331,
+    "base_full": 1063,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2271,
+    "p50": 8.933081313052298,
+    "p90": 12.118573174532685,
+    "p99": 119.6683939724453,
+    "mean": 13.94995598539513
+   },
+   "no_local_after_move_s": {
+    "n": 2464,
+    "p50": 8.933081313052298,
+    "p90": 21.725071679051325,
+    "p99": 167.08111879586613,
+    "mean": 16.097377062395935
+   },
+   "moves_reaching_local": 0.9196428571428571,
+   "moves": 2464,
+   "bytes_per_session_h_gb": {
+    "patch": 1.506326964926096,
+    "staging": 26.982130009502153,
+    "migration": 19.26759638708998
+   },
+   "peak_gbps": 60.191526775081606,
+   "mean_gbps": 6.791972033638157,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 28.320603248503748,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 163.91886519033918,
+   "blocked_starts": 0,
+   "session_h": 127.99999999999997,
+   "reuse_ratio": 0.5559732664995823,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 1,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 10.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 1.0,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 1,
+   "wall_s": 0.5557413101196289
+  },
+  {
+   "method": "base",
+   "local_frac": 0.9052117145248988,
+   "remote_frac": 0.08709168765170827,
+   "stall_frac": 0.007696597823392964,
+   "stalls_per_session_h": {
+    "1.0": 18.4375,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 27.707752164214646,
+   "migrations": {
+    "started": 2485,
+    "completed": 2360,
+    "cancelled": 102,
+    "base_delta": 774,
+    "base_full": 1711,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2335,
+    "p50": 8.929144715191796,
+    "p90": 10.364817046631288,
+    "p99": 103.84099810558382,
+    "mean": 13.355115912635098
+   },
+   "no_local_after_move_s": {
+    "n": 2540,
+    "p50": 8.929144715191796,
+    "p90": 17.38424346273223,
+    "p99": 157.43972310493746,
+    "mean": 14.404207882208517
+   },
+   "moves_reaching_local": 0.9161417322834645,
+   "moves": 2540,
+   "bytes_per_session_h_gb": {
+    "patch": 1.4975948851949832,
+    "migration": 28.252591336832243
+   },
+   "peak_gbps": 50.10905271618823,
+   "mean_gbps": 4.231137596021643,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 22.992590169254566,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 169.03789442111002,
+   "blocked_starts": 0,
+   "session_h": 128.0,
+   "reuse_ratio": 0.3114688128772636,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 1,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 10.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 1.0,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 2,
+   "wall_s": 0.41451597213745117
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.9052119985502689,
+   "remote_frac": 0.08708817955687113,
+   "stall_frac": 0.00769982189286,
+   "stalls_per_session_h": {
+    "1.0": 18.4453125,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 27.71935881429596,
+   "migrations": {
+    "started": 2486,
+    "completed": 2361,
+    "cancelled": 103,
+    "base_delta": 1393,
+    "base_full": 1093,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2336,
+    "p50": 8.929144715191796,
+    "p90": 10.499560963633485,
+    "p99": 103.84099810558382,
+    "mean": 13.371372350187716
+   },
+   "no_local_after_move_s": {
+    "n": 2541,
+    "p50": 8.929144715191796,
+    "p90": 17.38862408148634,
+    "p99": 155.81504200483596,
+    "mean": 14.418537763359696
+   },
+   "moves_reaching_local": 0.9161747343565525,
+   "moves": 2541,
+   "bytes_per_session_h_gb": {
+    "patch": 1.4974874525710364,
+    "migration": 19.737276356247957,
+    "staging": 28.053634082889978
+   },
+   "peak_gbps": 50.25907715495357,
+   "mean_gbps": 7.00990547793191,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 28.010186359276176,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 168.99177694582437,
+   "blocked_starts": 0,
+   "session_h": 128.0,
+   "reuse_ratio": 0.5603378921962993,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 1,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 10.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 1.0,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 2,
+   "wall_s": 0.5393316745758057
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.8787716979712717,
+   "remote_frac": 0.11408007979417306,
+   "stall_frac": 0.007148222234555236,
+   "stalls_per_session_h": {
+    "1.0": 17.125000000000004,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 25.733600044398862,
+   "migrations": {
+    "started": 2327,
+    "completed": 2194,
+    "cancelled": 110,
+    "base_delta": 1591,
+    "base_full": 736,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2139,
+    "p50": 8.905156236588482,
+    "p90": 16.86492365996037,
+    "p99": 152.24998239469846,
+    "mean": 15.027416111791783
+   },
+   "no_local_after_move_s": {
+    "n": 2376,
+    "p50": 8.905156236588482,
+    "p90": 28.444895220374747,
+    "p99": 190.77339106564887,
+    "mean": 17.53391629839665
+   },
+   "moves_reaching_local": 0.8926767676767676,
+   "moves": 2376,
+   "bytes_per_session_h_gb": {
+    "patch": 1.3886216036520285,
+    "migration": 14.41815259860792,
+    "staging": 44.28214580916335
+   },
+   "peak_gbps": 60.188898535533674,
+   "mean_gbps": 8.545979734957958,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 28.744728177462033,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 158.87517919007885,
+   "blocked_starts": 0,
+   "session_h": 127.99999999999997,
+   "reuse_ratio": 0.6837129351095832,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 2,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 10.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 1.0,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 0,
+   "wall_s": 0.619675874710083
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.8930590164216707,
+   "remote_frac": 0.09944814734598771,
+   "stall_frac": 0.007492836232341576,
+   "stalls_per_session_h": {
+    "1.0": 17.937500000000004,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 26.974210436429647,
+   "migrations": {
+    "started": 2394,
+    "completed": 2298,
+    "cancelled": 82,
+    "base_delta": 1647,
+    "base_full": 747,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2271,
+    "p50": 8.933081313052298,
+    "p90": 12.118573174532685,
+    "p99": 119.6683939724453,
+    "mean": 13.945279597485273
+   },
+   "no_local_after_move_s": {
+    "n": 2464,
+    "p50": 8.933081313052298,
+    "p90": 21.725071679051325,
+    "p99": 167.08111879586613,
+    "mean": 16.093352709259797
+   },
+   "moves_reaching_local": 0.9196428571428571,
+   "moves": 2464,
+   "bytes_per_session_h_gb": {
+    "patch": 1.5061925026162077,
+    "staging": 46.58528932608545,
+    "migration": 14.906133866141905
+   },
+   "peak_gbps": 70.01309944465254,
+   "mean_gbps": 8.959660898822147,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 29.048109827653075,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 163.8900779562757,
+   "blocked_starts": 0,
+   "session_h": 127.99999999999997,
+   "reuse_ratio": 0.6879699248120301,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 2,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 10.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 1.0,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 1,
+   "wall_s": 0.6514222621917725
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.9052104478231212,
+   "remote_frac": 0.08709295435348578,
+   "stall_frac": 0.00769659782339297,
+   "stalls_per_session_h": {
+    "1.0": 18.4375,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 27.707752164214646,
+   "migrations": {
+    "started": 2485,
+    "completed": 2360,
+    "cancelled": 102,
+    "base_delta": 1743,
+    "base_full": 742,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2335,
+    "p50": 8.929144715191796,
+    "p90": 10.40583564127337,
+    "p99": 103.84099810558382,
+    "mean": 13.353046536392927
+   },
+   "no_local_after_move_s": {
+    "n": 2540,
+    "p50": 8.929144715191796,
+    "p90": 17.38862408148634,
+    "p99": 157.43972310493746,
+    "mean": 14.40185806513662
+   },
+   "moves_reaching_local": 0.9161417322834645,
+   "moves": 2540,
+   "bytes_per_session_h_gb": {
+    "patch": 1.4969152813691542,
+    "migration": 14.85740760469645,
+    "staging": 48.04979161623664
+   },
+   "peak_gbps": 60.28275374644489,
+   "mean_gbps": 9.159696284771808,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 28.91446790150941,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 168.95175321914314,
+   "blocked_starts": 0,
+   "session_h": 128.0,
+   "reuse_ratio": 0.7014084507042253,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 2,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 10.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 1.0,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 2,
+   "wall_s": 0.6440639495849609
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.8786845038782722,
+   "remote_frac": 0.11416747181854729,
+   "stall_frac": 0.007148024303180419,
+   "stalls_per_session_h": {
+    "1.0": 17.125000000000004,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 25.732887491449517,
+   "migrations": {
+    "started": 2326,
+    "completed": 2194,
+    "cancelled": 109,
+    "base_delta": 1467,
+    "base_full": 859,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2138,
+    "p50": 8.929144715191796,
+    "p90": 17.008108583047033,
+    "p99": 152.24998239469846,
+    "mean": 15.058659214452703
+   },
+   "no_local_after_move_s": {
+    "n": 2376,
+    "p50": 8.929144715191796,
+    "p90": 28.444895220374747,
+    "p99": 191.2838502469931,
+    "mean": 17.55968553333341
+   },
+   "moves_reaching_local": 0.8922558922558923,
+   "moves": 2376,
+   "bytes_per_session_h_gb": {
+    "patch": 1.3938909568166977,
+    "migration": 15.970919004421043,
+    "staging": 69.48994146527933
+   },
+   "peak_gbps": 70.24501439374436,
+   "mean_gbps": 12.352675758437904,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 29.28456619681193,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 159.4304908716651,
+   "blocked_starts": 0,
+   "session_h": 127.99999999999997,
+   "reuse_ratio": 0.6306964746345658,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 4,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 10.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 1.0,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 0,
+   "wall_s": 0.7784397602081299
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.8929879583052783,
+   "remote_frac": 0.09952251117116327,
+   "stall_frac": 0.007489530523558432,
+   "stalls_per_session_h": {
+    "1.0": 17.929687500000004,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 26.962309884810335,
+   "migrations": {
+    "started": 2394,
+    "completed": 2297,
+    "cancelled": 83,
+    "base_delta": 1506,
+    "base_full": 888,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2271,
+    "p50": 8.933081313052753,
+    "p90": 12.300352470870166,
+    "p99": 119.6683939724453,
+    "mean": 13.960275052746908
+   },
+   "no_local_after_move_s": {
+    "n": 2464,
+    "p50": 8.938126332906904,
+    "p90": 21.22786726205777,
+    "p99": 167.08111879586613,
+    "mean": 16.10664149985786
+   },
+   "moves_reaching_local": 0.9196428571428571,
+   "moves": 2464,
+   "bytes_per_session_h_gb": {
+    "patch": 1.5089047692337145,
+    "staging": 74.11823032330047,
+    "migration": 16.72591711754288
+   },
+   "peak_gbps": 76.68930244934757,
+   "mean_gbps": 13.134656314321997,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 29.495766529750966,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 164.16573405990223,
+   "blocked_starts": 0,
+   "session_h": 127.99999999999997,
+   "reuse_ratio": 0.6290726817042607,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 4,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 10.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 1.0,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 1,
+   "wall_s": 0.8297650814056396
+  },
+  {
+   "method": "otter",
+   "local_frac": 0.9051034370749169,
+   "remote_frac": 0.0871999651016902,
+   "stall_frac": 0.007696597823392973,
+   "stalls_per_session_h": {
+    "1.0": 18.4375,
+    "2.0": 0.0,
+    "5.0": 0.0,
+    "10.0": 0.0
+   },
+   "stalled_s_per_session_h": 27.707752164214646,
+   "migrations": {
+    "started": 2485,
+    "completed": 2360,
+    "cancelled": 102,
+    "base_delta": 1594,
+    "base_full": 891,
+    "base_staged": 0
+   },
+   "readiness_s": {
+    "n": 2335,
+    "p50": 8.929144715191796,
+    "p90": 10.510196007742707,
+    "p99": 104.02870193282479,
+    "mean": 13.373933958947067
+   },
+   "no_local_after_move_s": {
+    "n": 2540,
+    "p50": 8.929144715191796,
+    "p90": 17.38862408148634,
+    "p99": 157.43972310493746,
+    "mean": 14.421271668590395
+   },
+   "moves_reaching_local": 0.9161417322834645,
+   "moves": 2540,
+   "bytes_per_session_h_gb": {
+    "patch": 1.499844935447646,
+    "migration": 16.860672888601954,
+    "staging": 74.45127739767851
+   },
+   "peak_gbps": 80.10905271618824,
+   "mean_gbps": 13.199899764867906,
+   "link_util_p99": 1.0,
+   "link_util_p50": 0.0,
+   "mem_site_mean_gb": 29.50917402944193,
+   "mem_site_peak_gb": 31.097460384,
+   "gpu_mig_s_per_session_h": 169.27800950071207,
+   "blocked_starts": 0,
+   "session_h": 128.0,
+   "reuse_ratio": 0.6414486921529176,
+   "cfg": {
+    "life_s": 1200.0,
+    "drain_per_site_h": 0.1,
+    "drain_s": 600.0,
+    "k_stage": 4,
+    "E": 16,
+    "G": 8,
+    "N": 64,
+    "C_gbps": 10.0,
+    "M_gb": 32.0,
+    "dwell_s": 180.0,
+    "persist": 1.0,
+    "T_end": 9000.0,
+    "T_warm": 1800.0
+   },
+   "seed": 2,
+   "wall_s": 0.8213770389556885
+  }
+ ]
+}
