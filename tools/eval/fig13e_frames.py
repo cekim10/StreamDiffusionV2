@@ -123,7 +123,8 @@ def plot(a):
                             family="DejaVu Sans", style="italic", weight="bold", color="black",
                             bbox=dict(boxstyle="round,pad=0.18", fc="white", alpha=0.85, ec="none"))
                 if c == 0:
-                    fig.text((x0 - 0.12) / FIG_W, (y + fh / 2) / H, label, ha="right", va="center", fontsize=F_LABEL)
+                    fig.text((x0 - 0.12) / FIG_W, (y + fh / 2) / H, label, ha="right", va="center", fontsize=F_LABEL,
+                             weight="bold" if key == "drift" else "normal")   # the system's row in bold (user 2026-12-05)
             if key in notes:
                 text, col, box, cx = notes[key]
                 fig.text((x0 + cx * (fw + gap) + 0.02) / FIG_W, (y + fh + 0.08) / H, text, ha="left", va="bottom",
