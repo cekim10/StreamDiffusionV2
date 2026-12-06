@@ -1,0 +1,62 @@
+{
+ "rule": {
+  "S": 74,
+  "seed": 0,
+  "ks": [
+   1,
+   2,
+   4,
+   8,
+   25
+  ],
+  "frame": "last of the call"
+ },
+ "inputs": {
+  "dog": {
+   "reference_equal_across_runs": true,
+   "drift": {
+    "run": "expFL_dog_s0_S74/policy=precopy_replay_bw=1000_rho=none_tm=inf_rep=1_sinksync_retain_reuse_20261204-193506",
+    "psnr": {
+     "1": 25.134637080997074,
+     "2": 24.621331859012592,
+     "4": 28.1475044413402,
+     "8": 35.91765019505146,
+     "25": 39.54653561682454
+    }
+   },
+   "psink": {
+    "run": "expFL_dog_s0_S74/policy=precopy_sink_bw=1000_rho=none_tm=inf_thr=256_rl=10_rep=1_20261204-194019",
+    "psnr": {
+     "1": 19.990651085154404,
+     "2": 18.8302444106183,
+     "4": 23.403869274938238,
+     "8": 34.99834977798058,
+     "25": 39.2299110466407
+    }
+   }
+  },
+  "train": {
+   "reference_equal_across_runs": true,
+   "drift": {
+    "run": "expFL_train_s0_S74/policy=precopy_replay_bw=1000_rho=none_tm=inf_rep=1_sinksync_retain_reuse_20261204-214644",
+    "psnr": {
+     "1": 32.62059883934212,
+     "2": 26.491487885618675,
+     "4": 27.43352651381633,
+     "8": 32.05388976609643,
+     "25": 43.696859817524974
+    }
+   },
+   "psink": {
+    "run": "expFL_train_s0_S74/policy=precopy_sink_bw=1000_rho=none_tm=inf_thr=256_rl=10_rep=1_20261204-215714",
+    "psnr": {
+     "1": 17.807480773290795,
+     "2": 18.25759820088292,
+     "4": 19.426884731973033,
+     "8": 28.89975123599899,
+     "25": 43.49589637800105
+    }
+   }
+  }
+ }
+}
