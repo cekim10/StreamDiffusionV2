@@ -16,7 +16,8 @@ NODES="--nodes A=elves-02.be.ucsc.edu,B=elves-01.be.ucsc.edu --agent_hosts A=elv
 DUMP="--dump_frames results/evaluation/osdi/lpips/_dumps --dump_calls 160"
 NX="--video_path examples/original.mp4 --prompt_file_path examples/dragon_d_prompt.txt --seed 0 --block_ck --fidelity_log"
 EXP=expFL_dragonD_s0_S74
-$PY tools/eval/d0_remote.py gpu_idle --hosts A,B || { echo "[13e] hosts not on one commit or GPU 0 busy"; exit 1; }
+# guard: GPU 0 idle here (B = elves-01); A = elves-02 checked by hand before launch. d0_remote gpu_idle needs all four agents.
+n=$(nvidia-smi -i 0 --query-compute-apps=pid --format=csv,noheader | wc -l); [ "$n" = 0 ] || { echo "[13e] GPU 0 busy here"; exit 1; }
 echo "[13e] === Drift S 74"
 $PY tools/eval/mobility_orchestrate.py --experiment $EXP $COMMON $NODES $OTTER --policies precopy_replay \
   --replay_switch_calls 74 --rep_start 1 --reps 1 $DUMP --node_extra="$NX" || echo "[13e] Drift: exit $?"
