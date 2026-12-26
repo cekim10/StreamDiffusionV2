@@ -143,15 +143,76 @@ def plot(a):
         print(f"  {name}.{{pdf,png}}")
 
 
+# ---- one column (user 2026-12-25): the layout, tile aspect and printed font sizes of the motivation frame figure
+# (plot_state_loss_frames_cat_col.py, Fig. 4) so the two read as one family; Drift colorset annotations:
+# blue (#0070C0, replay / recent KV) on the Drift row, red (#CC0000, issue) on the without-replay row.
+NOTES_COL = {"dragonD": {"drift": ("Matches the uninterrupted frames", "#0070C0", None),
+                         "psink": ("Head and pose change (C+1 to C+4)", "#CC0000", (0, 2))}}
+
+
+def plot_col(a):
+    import matplotlib.pyplot as plt
+    from matplotlib.patches import Rectangle
+    from PIL import Image
+    sys.path.insert(0, str(ROOT / "tools"))
+    import make_background_figures as bf
+    bf.configure_matplotlib()
+    W, TILE_AR, TOP, GAP, BAND, BOTTOM = 12.15, 2.0, 0.46, 0.07, 0.40, 0.08
+    LEFT_PAD, LABEL_W, RIGHT_PAD = 0.03, 2.66, 0.03
+    fdir = Path(a.frames)
+    info = json.loads((fdir / "psnr.json").read_text())["inputs"]
+    out = Path(a.out) if a.out else LP / "figures"
+    for inp in (a.inputs.split(",") if a.inputs else INPUTS):
+        notes = NOTES_COL.get(inp, {})
+        n = len(KS)
+        x0 = LEFT_PAD + LABEL_W
+        fw = (W - x0 - RIGHT_PAD - (n - 1) * GAP) / n
+        fh = fw / TILE_AR
+        gaps = [0.0] + [GAP + (BAND if key in notes else 0.0) for _, key in ROWS[1:]]
+        H = TOP + len(ROWS) * fh + sum(gaps) + BOTTOM
+        fig = plt.figure(figsize=(W, H))
+        y = H - TOP
+        for r, (label, key) in enumerate(ROWS):
+            y -= gaps[r] + fh
+            for c, k in enumerate(KS):
+                im = np.asarray(Image.open(fdir / f"{inp}_{key}_k{k}.png"))
+                Hf, Wf = im.shape[:2]
+                keep = min(Hf, int(round(Wf / TILE_AR)))
+                r0 = (Hf - keep) // 2
+                ax = fig.add_axes([(x0 + c * (fw + GAP)) / W, y / H, fw / W, fh / H])
+                ax.imshow(im[r0:r0 + keep], aspect="auto"); ax.set_xticks([]); ax.set_yticks([])
+                for sp in ax.spines.values():
+                    sp.set_visible(False)
+                if r == 0:
+                    ax.text(0.5, 1.04, f"C+{k}", transform=ax.transAxes, ha="center", va="bottom", fontsize=bf.F2_TICK)
+                if key != "ref":
+                    bf._in_label(ax, 0.04, 0.05, f"{info[inp][key]['psnr'][str(k)]:.0f} dB", bf.F2_ANNOT, transform=ax.transAxes,
+                                 ha="left", va="bottom", color=bf.PS_INK, weight="bold",
+                                 bbox=dict(boxstyle="round,pad=0.18", fc="white", alpha=0.85, ec="none"))
+                if c == 0:
+                    fig.text((x0 - 0.12) / W, (y + fh / 2) / H, label, ha="right", va="center", fontsize=bf.F2_LABEL,
+                             weight="bold" if key == "drift" else "normal", linespacing=1.0)
+            if key in notes:
+                text, col, box = notes[key]
+                fig.text((x0 + 0.02) / W, (y + fh + BAND / 2 - 0.02) / H, text, ha="left", va="center", fontsize=bf.F2_ANNOT,
+                         family=bf.CAKE_SANS, style="italic", weight="bold", color=col)
+                if box is not None:
+                    bx0 = x0 + box[0] * (fw + GAP) - 0.03
+                    bx1 = x0 + box[1] * (fw + GAP) + fw + 0.03
+                    fig.add_artist(Rectangle((bx0 / W, (y - 0.03) / H), (bx1 - bx0) / W, (fh + 0.06) / H,
+                                             transform=fig.transFigure, fill=False, ec=col, lw=3.0))
+        bf.save(fig, out / f"fig13e_frames_{inp}_col", tight=False)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("mode", choices=["extract", "plot"])
+    ap.add_argument("mode", choices=["extract", "plot", "plotcol"])
     ap.add_argument("--frames", default=str(OUTD))
     ap.add_argument("--out", default=None)
     ap.add_argument("--inputs", default=None, help="comma list (default: both)")
     ap.add_argument("--notes", action="store_true", help="in-figure notes (NOTES)")
     a = ap.parse_args()
-    extract(a) if a.mode == "extract" else plot(a)
+    {"extract": extract, "plot": plot, "plotcol": plot_col}[a.mode](a)
 
 
 if __name__ == "__main__":
