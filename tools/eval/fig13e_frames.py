@@ -43,7 +43,9 @@ def extract(_a):
     OUTD.mkdir(parents=True, exist_ok=True)
     calls = [S - 1 + k for k in KS]
     res = {"rule": {"S": S, "seed": SEED, "ks": KS, "frame": "last of the call"}, "inputs": {}}
-    for inp in INPUTS:
+    if (OUTD / "psnr.json").exists():   # keep the other inputs' entries
+        res["inputs"] = json.loads((OUTD / "psnr.json").read_text()).get("inputs", {})
+    for inp in (_a.inputs.split(",") if _a.inputs else INPUTS):   # dragonD: run_fig13e_dragon.sh (2026-12-25)
         exp = EVAL / f"expFL_{inp}_s{SEED}_S{S}"
         rec, refs = {}, {}
         for m, pat in METHODS.items():
